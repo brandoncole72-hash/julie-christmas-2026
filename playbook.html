@@ -456,6 +456,61 @@
     color: var(--ink-soft);
     border-top: 1px solid rgba(216, 180, 108, 0.4);
   }
+
+  /* What's Legit, What Isn't */
+  .legit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 14px;
+  }
+  .legit-card {
+    background: #FFFDF9;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--gold);
+    border-radius: 14px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    box-shadow: 0 4px 14px rgba(46, 20, 62, 0.05);
+  }
+  .legit-card h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 22px;
+    line-height: 1.15;
+    color: var(--plum);
+    margin-bottom: 10px;
+    text-wrap: balance;
+  }
+  .legit-note {
+    font-size: 12px;
+    font-style: italic;
+    color: var(--plum);
+    background: rgba(46, 20, 62, 0.06);
+    border-left: 3px solid var(--plum);
+    border-radius: 0 8px 8px 0;
+    padding: 6px 9px;
+    margin-bottom: 10px;
+  }
+  .legit-cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .legit-col { border-radius: 10px; padding: 10px 11px; min-width: 0; }
+  .legit-col.red { background: rgba(142, 38, 56, 0.06); border: 1px solid rgba(142, 38, 56, 0.18); }
+  .legit-col.green { background: rgba(23, 69, 54, 0.07); border: 1px solid rgba(23, 69, 54, 0.18); }
+  .legit-label { font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; }
+  .legit-col.red .legit-label { color: #8E2638; }
+  .legit-col.green .legit-label { color: var(--emerald); }
+  .legit-col ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .legit-col li { position: relative; padding-left: 22px; font-size: 12.8px; line-height: 1.45; color: var(--ink); overflow-wrap: anywhere; }
+  .legit-col li::before { position: absolute; left: 0; top: 0; }
+  .legit-col.red li::before { content: "🚩"; }
+  .legit-col.green li::before { content: "✅"; }
+  .legit-check-label { font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--plum); margin-bottom: 5px; }
+  .legit-card .prompt-box { margin-top: auto; }
 </style>
 </head>
 <body>
@@ -484,6 +539,7 @@
     <a href="#shortcuts">Hidden Shortcuts</a>
     <a href="#whoa">Instant "Whoa"</a>
     <a href="#chains">Handoff Chains</a>
+    <a href="#legit">Legit vs. Not</a>
     <a href="#south-point">South Point Bonus</a>
   </div>
 </nav>
@@ -1672,6 +1728,220 @@ Step 2 (Paste into Claude): Using these verified pain points, write a 1-page Fet
     <p class="chain-act">Lock repeatable weekly digests, follow-up watchdogs, and client/competitor alerts into memory + silence-ruled routines.</p>
   </div>
 </div>
+  </section>
+
+  <section class="sec" id="legit">
+    <div class="sec-head">
+      <div class="sec-kicker">Red Flags vs. Green Flags · Your Quick Sniff Test</div>
+      <h2>What&#x27;s Legit, What Isn&#x27;t</h2>
+    </div>
+    <p class="sec-intro">Your quick sniff test for the stuff that sounds great and isn&#x27;t. Scan the red flags, look for the green ones, and paste the quick check into Grok, Claude, or ChatGPT when something feels off.</p>
+    <div class="legit-grid">
+    <div class="legit-card">
+      <h3>1. Casino &amp; Vegas Myths vs. Real Edges</h3>
+      <div class="legit-cols">
+        <div class="legit-col red">
+          <div class="legit-label">🚩 Red Flags</div>
+          <ul>
+            <li>Martingale or any &quot;double after a loss&quot; progression system. It doesn&#x27;t change the house edge; it just makes the losing streaks bigger.</li>
+            <li>A machine that&#x27;s &quot;due&quot; or &quot;hot.&quot; Every spin is independent.</li>
+            <li>Slot timing tricks, or &quot;loose&quot; machines at certain hours, sold as a system.</li>
+            <li>Card-counting apps or &quot;guaranteed&quot; blackjack courses.</li>
+            <li>&quot;Play this way and the comps will cover it.&quot; Comps are a perk, not a profit.</li>
+          </ul>
+        </div>
+        <div class="legit-col green">
+          <div class="legit-label">✅ Green Flags</div>
+          <ul>
+            <li>Basic strategy for the exact rules on that table.</li>
+            <li>Game selection: 3:2 blackjack beats 6:5.</li>
+            <li>Full-pay video poker, once you&#x27;ve checked the pay table.</li>
+            <li>A bankroll and a session limit set before you sit down.</li>
+            <li>The players club: use your card every session.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="legit-check-label">Quick Check · AI Prompt</div>
+      <div class="prompt-box">
+        <pre class="prompt-text">Vet this casino claim or betting &#x27;system&#x27; for me: [paste it]. Separate the math from the myth, flag any progression system or &#x27;due machine&#x27; logic, and tell me the real edge (if any) using basic strategy, game rules, and bankroll discipline. Keep it short.</pre>
+        <button type="button" class="copy-btn" data-copy="Vet this casino claim or betting &#x27;system&#x27; for me: [paste it]. Separate the math from the myth, flag any progression system or &#x27;due machine&#x27; logic, and tell me the real edge (if any) using basic strategy, game rules, and bankroll discipline. Keep it short.">Copy</button>
+      </div>
+    </div>
+    <div class="legit-card">
+      <h3>2. AI Tool Hype &amp; Fake Tools</h3>
+      <div class="legit-cols">
+        <div class="legit-col red">
+          <div class="legit-label">🚩 Red Flags</div>
+          <ul>
+            <li>&quot;GPT-5 unlocked,&quot; &quot;Grok Pro free,&quot; or lookalike Grok, Claude, or ChatGPT clones.</li>
+            <li>Any app or site that asks for your API key, password, or login code.</li>
+            <li>Browser extensions that ask to read and change data on every site you visit.</li>
+            <li>&quot;AI that guarantees income&quot; or done-for-you bots sold with earnings screenshots.</li>
+            <li>Prompt packs sold as magic, or fake official apps in app stores.</li>
+          </ul>
+        </div>
+        <div class="legit-col green">
+          <div class="legit-label">✅ Green Flags</div>
+          <ul>
+            <li>Official apps from the real publisher, downloaded from the official site or store listing.</li>
+            <li>Check the publisher name and domain before you install or sign in.</li>
+            <li>Business or enterprise plans with privacy and data-retention settings turned on.</li>
+            <li>Keep client and candidate personal info, and SSG legal documents, out of unknown tools.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="legit-check-label">Quick Check · AI Prompt</div>
+      <div class="prompt-box">
+        <pre class="prompt-text">Is this AI tool legit? Name: [tool]. Link or app store listing: [URL]. Publisher: [name]. What it asks for (permissions, API keys, payment): [details]. List red flags, how to confirm the real publisher and domain, and safer official alternatives.</pre>
+        <button type="button" class="copy-btn" data-copy="Is this AI tool legit? Name: [tool]. Link or app store listing: [URL]. Publisher: [name]. What it asks for (permissions, API keys, payment): [details]. List red flags, how to confirm the real publisher and domain, and safer official alternatives.">Copy</button>
+      </div>
+    </div>
+    <div class="legit-card">
+      <h3>3. Credit Repair &amp; Business-Funding Scams</h3>
+      <div class="legit-cols">
+        <div class="legit-col red">
+          <div class="legit-label">🚩 Red Flags</div>
+          <ul>
+            <li>Credit-repair fees charged before the work is done. The Credit Repair Organizations Act (CROA) prohibits that.</li>
+            <li>A &quot;new credit identity&quot; or CPN (credit privacy number).</li>
+            <li>Guaranteed approvals, or &quot;tradeline rental&quot; sold as a score fix.</li>
+            <li>Merchant cash advances pitched as loans, especially with stacking or a confession of judgment.</li>
+            <li>&quot;Grant&quot; offers that charge a fee, or Net-30 vendor programs that never report to the bureaus.</li>
+          </ul>
+        </div>
+        <div class="legit-col green">
+          <div class="legit-label">✅ Green Flags</div>
+          <ul>
+            <li>Free weekly reports at annualcreditreport.com, and disputing errors yourself with the bureaus.</li>
+            <li>SBA lenders, banks, and CDFIs for real business financing.</li>
+            <li>A D-U-N-S number is free from Dun &amp; Bradstreet.</li>
+            <li>Read any factor rate as an APR, and get the total payback in writing before you sign.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="legit-check-label">Quick Check · AI Prompt</div>
+      <div class="prompt-box">
+        <pre class="prompt-text">Review this credit or business-funding offer: [paste offer or terms]. Flag upfront fees, guarantees, CPNs, tradelines, stacking, confession-of-judgment clauses, and grant fees. Convert any factor rate into an approximate APR and total cost, and list legitimate alternatives.</pre>
+        <button type="button" class="copy-btn" data-copy="Review this credit or business-funding offer: [paste offer or terms]. Flag upfront fees, guarantees, CPNs, tradelines, stacking, confession-of-judgment clauses, and grant fees. Convert any factor rate into an approximate APR and total cost, and list legitimate alternatives.">Copy</button>
+      </div>
+    </div>
+    <div class="legit-card">
+      <h3>4. Staffing &amp; Recruiting Fraud</h3>
+      <div class="legit-cols">
+        <div class="legit-col red">
+          <div class="legit-label">🚩 Red Flags</div>
+          <ul>
+            <li>Fake candidates or deepfake video interviews.</li>
+            <li>Credential or license fraud, or a license that doesn&#x27;t match the name.</li>
+            <li>Identity mismatch between the applicant, the ID, and the person who shows up.</li>
+            <li>Fake district or RFP emails that phish for logins, documents, or payments.</li>
+            <li>Payroll-diversion or business-email-compromise messages asking to change bank details, or one &quot;clinician&quot; applying to many agencies.</li>
+          </ul>
+        </div>
+        <div class="legit-col green">
+          <div class="legit-label">✅ Green Flags</div>
+          <ul>
+            <li>Verify licenses directly with the state board, ASHA, or the BACB.</li>
+            <li>Live video ID checks that match the person to their documents.</li>
+            <li>Call back on a known number before changing any bank or payroll info.</li>
+            <li>References checked independently, using contact details you find yourself.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="legit-check-label">Quick Check · AI Prompt</div>
+      <div class="prompt-box">
+        <pre class="prompt-text">Screen this candidate, client, or email for staffing fraud: [paste details, no SSNs or full DOBs]. Look for identity mismatch, credential red flags, phishing signals, and bank-change requests. Give me a verification checklist using state boards, ASHA, BACB, and independent call-backs.</pre>
+        <button type="button" class="copy-btn" data-copy="Screen this candidate, client, or email for staffing fraud: [paste details, no SSNs or full DOBs]. Look for identity mismatch, credential red flags, phishing signals, and bank-change requests. Give me a verification checklist using state boards, ASHA, BACB, and independent call-backs.">Copy</button>
+      </div>
+    </div>
+    <div class="legit-card">
+      <h3>5. FetchBid Marketplace Fraud</h3>
+      <div class="legit-cols">
+        <div class="legit-col red">
+          <div class="legit-label">🚩 Red Flags</div>
+          <ul>
+            <li>A pro or customer asking to pay off-platform.</li>
+            <li>Pros with no Florida license or proof of insurance.</li>
+            <li>Overpayment or refund scams (&quot;I sent too much, send the difference back&quot;).</li>
+            <li>Review farming or sudden bursts of identical five-star reviews.</li>
+            <li>Chargeback abuse, or account-takeover attempts and odd login alerts.</li>
+          </ul>
+        </div>
+        <div class="legit-col green">
+          <div class="legit-label">✅ Green Flags</div>
+          <ul>
+            <li>Payments stay in Stripe escrow, start to finish.</li>
+            <li>Verify Florida licenses on the DBPR license lookup.</li>
+            <li>Check the certificate of insurance (COI) with the insurer or agent.</li>
+            <li>Identity checks before a pro is listed.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="legit-check-label">Quick Check · AI Prompt</div>
+      <div class="prompt-box">
+        <pre class="prompt-text">Review this FetchBid message, pro profile, or dispute: [paste it]. Flag off-platform payment requests, overpayment or refund tricks, license or insurance gaps, review manipulation, and account-takeover signs. Suggest a fair next step that keeps payment in Stripe escrow.</pre>
+        <button type="button" class="copy-btn" data-copy="Review this FetchBid message, pro profile, or dispute: [paste it]. Flag off-platform payment requests, overpayment or refund tricks, license or insurance gaps, review manipulation, and account-takeover signs. Suggest a fair next step that keeps payment in Stripe escrow.">Copy</button>
+      </div>
+    </div>
+    <div class="legit-card">
+      <h3>6. Travel Deal Scams</h3>
+      <div class="legit-cols">
+        <div class="legit-col red">
+          <div class="legit-label">🚩 Red Flags</div>
+          <ul>
+            <li>Fake booking sites that copy a real airline, hotel, or travel brand.</li>
+            <li>Vegas packages priced far below everyone else.</li>
+            <li>&quot;Free&quot; stays or cheap trips that require a timeshare presentation.</li>
+            <li>&quot;Support&quot; phone numbers from search ads that aren&#x27;t the airline or hotel.</li>
+            <li>Resort-fee bait: a low nightly rate, then fees added later.</li>
+          </ul>
+        </div>
+        <div class="legit-col green">
+          <div class="legit-label">✅ Green Flags</div>
+          <ul>
+            <li>Book direct with the airline or hotel, or through a major online travel agency.</li>
+            <li>Use Google Flights price alerts to catch real drops.</li>
+            <li>Compare the total price, including resort fees and taxes.</li>
+            <li>Type the official site address yourself instead of tapping an ad or email link.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="legit-check-label">Quick Check · AI Prompt</div>
+      <div class="prompt-box">
+        <pre class="prompt-text">Is this travel deal legit? [paste deal, link, or email]. Check the seller and domain, compare against typical prices, look for timeshare strings, resort fees, and fake support numbers, and tell me the safest way to book it.</pre>
+        <button type="button" class="copy-btn" data-copy="Is this travel deal legit? [paste deal, link, or email]. Check the seller and domain, compare against typical prices, look for timeshare strings, resort fees, and fake support numbers, and tell me the safest way to book it.">Copy</button>
+      </div>
+    </div>
+    <div class="legit-card">
+      <h3>7. Legal &amp; PE-Separation Caution</h3>
+      <div class="legit-note">Operational hygiene only, not legal advice. Your attorney and legal AI system stay in charge.</div>
+      <div class="legit-cols">
+        <div class="legit-col red">
+          <div class="legit-label">🚩 Red Flags</div>
+          <ul>
+            <li>Anyone who promises a legal or settlement outcome.</li>
+            <li>Pressure to sign, settle, or share documents fast.</li>
+            <li>Requests to upload privileged or SSG-related documents to an unvetted AI tool or service.</li>
+            <li>&quot;Settlement consultants&quot; or go-betweens who aren&#x27;t your counsel.</li>
+          </ul>
+        </div>
+        <div class="legit-col green">
+          <div class="legit-label">✅ Green Flags</div>
+          <ul>
+            <li>Privileged documents stay with your attorney and your legal AI system.</li>
+            <li>General AI only for organizing facts you&#x27;ve cleared to share.</li>
+            <li>Confirm who someone represents before sending anything.</li>
+            <li>When unsure, ask your attorney first.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="legit-check-label">Quick Check · AI Prompt</div>
+      <div class="prompt-box">
+        <pre class="prompt-text">Operational hygiene check only (not legal advice): Here is a message or offer I received: [paste it, with privileged details removed]. Flag promises of outcomes, urgency pressure, requests for documents, and unclear representation. List neutral questions I could take to my attorney.</pre>
+        <button type="button" class="copy-btn" data-copy="Operational hygiene check only (not legal advice): Here is a message or offer I received: [paste it, with privileged details removed]. Flag promises of outcomes, urgency pressure, requests for documents, and unclear representation. List neutral questions I could take to my attorney.">Copy</button>
+      </div>
+    </div>
+    </div>
   </section>
 
   <section class="sec" id="south-point">
