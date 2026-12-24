@@ -511,6 +511,23 @@
   .legit-col.green li::before { content: "✅"; }
   .legit-check-label { font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--plum); margin-bottom: 5px; }
   .legit-card .prompt-box { margin-top: auto; }
+
+  /* Merged from Brandon's original Grok playbook */
+  .sub-head { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 21px; color: var(--plum); margin: 22px 0 4px; }
+  .sub-intro { font-size: 13.5px; color: var(--ink-soft); margin: 0 0 12px; }
+  .mode-table { width: 100%; border-collapse: collapse; background: #FFFDF9; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; font-size: 13.5px; }
+  .mode-table th { text-align: left; background: var(--plum); color: #EBD29B; padding: 8px 10px; font-size: 12.5px; }
+  .mode-table td { padding: 8px 10px; border-top: 1px solid var(--border); vertical-align: top; color: var(--ink); }
+  .mode-table td:first-child { font-weight: 700; color: var(--plum); white-space: nowrap; }
+  .moves-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 12px; }
+  .move-card { background: #FFFDF9; border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: 12px; padding: 12px 14px; }
+  .move-title { font-weight: 700; color: var(--plum); font-size: 14px; margin-bottom: 4px; }
+  .move-detail { font-size: 13px; color: var(--ink-soft); margin-bottom: 8px; }
+  .gems-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 10px; margin-bottom: 12px; }
+  .gem-card { background: var(--ivory); border: 1px solid rgba(46, 20, 62, 0.13); border-radius: 12px; padding: 10px 12px; }
+  .gem-card .prompt-box { margin-top: 6px; }
+  .gem-title { font-weight: 700; color: var(--plum); font-size: 13.5px; }
+  .closing-line { text-align: center; font-style: italic; margin: 8px 0 0; }
 </style>
 </head>
 <body>
@@ -530,11 +547,14 @@
     <a href="#daily-rules">Daily Rules</a>
     <a href="#platforms">Platform Deep Dives</a>
     <a href="#fetchbid-ceo">FetchBid CEO</a>
+    <a href="#toolkit">Business Toolkit</a>
     <a href="#iso">ISO Workforce Alliance</a>
     <a href="#back-office">Back-Office & Payroll</a>
     <a href="#legal-prep">Legal AI Prep</a>
     <a href="#credit">Capital Readiness</a>
     <a href="#travel">Travel Workflows</a>
+    <a href="#personal">Personal & Everyday</a>
+    <a href="#fun">Just for Fun</a>
     <a href="#phrases">Power Phrases</a>
     <a href="#shortcuts">Hidden Shortcuts</a>
     <a href="#whoa">Instant "Whoa"</a>
@@ -627,25 +647,38 @@
     </div>
     <div class="callout-card" style="margin-top:0; margin-bottom:16px;">
       <div class="callout-title">Where to paste each block</div>
-      <p class="sec-intro" style="margin:6px 0 0;">Block 1 → Grok custom instructions or your Grok Bot's standing memory · Block 2 → Claude Profile preferences or a Claude Project's instructions · Block 3 → ChatGPT Settings → Personalization → Custom Instructions. Each block is ready to paste as-is.</p>
+      <p class="sec-intro" style="margin:6px 0 0;">Block 1 → Grok's custom instructions (personalization) in Grok settings, or your Grok Bot's standing memory · Blocks 2 → Claude Profile preferences or a Claude Project's instructions · Block 3 → ChatGPT Settings → Personalization → Custom Instructions · Blocks 4–6 → the bot instructions when you create each Grok Bot (one bot, one job). Each block is ready to paste as-is.</p>
     </div>
     <div class="wf-grid">
       
         <div class="wf-card whoa-card">
-          <div class="wf-top-row"><span class="wf-title">1. Grok & Grok Bots (Your #1 Daily Driver — Standing Executive Rules)</span><span class="mini-pill">Grok & Grok Bots</span></div>
-          <div class="use-when"><strong>Paste into:</strong> Grok custom instructions or Grok Bot standing memory</div>
+          <div class="wf-top-row"><span class="wf-title">1. Grok & Grok Bots (Your #1 Daily Driver — Set Up Grok Once: Standing Executive Rules + About Me)</span><span class="mini-pill">Grok & Grok Bots</span></div>
+          <div class="use-when"><strong>Paste into:</strong> Grok's custom instructions (personalization) in Grok settings, or your Grok Bot's standing memory</div>
           <div class="prompt-box">
             <pre class="prompt-text">STANDING EXECUTIVE RULES FOR JULIE
 
 WHO I AM
 - Founder of ISO Workforce Alliance, a woman-owned nationwide school-district and healthcare staffing agency.
-- CEO and co-founder of FetchBid (fetchbid.net), a Tampa Bay local home-services marketplace.
+- CEO of FetchBid (fetchbid.net), which I co-own with my son Dylan. I run business and product; Dylan builds with Claude Code.
+- FetchBid is a Tampa Bay local home-services marketplace, testing in Hillsborough, Pinellas, Pasco, Hernando, and Manatee counties.
+- Customers post a project free with a budget and compare up to five offers. Sparky (our AI helper) scopes the project, and the price check helps everyone judge a fair price.
+- Pro fee: 10/8/6% with a 3% floor, and no lead fees. FetchBid covers 34 service types.
+- Payment held until the job is done is built but NOT switched on yet. Never describe it as live.
+- Pay and pricing rules are frozen until I lift them. Don't propose changing them unless I ask.
+- Spanish is a priority for customers, pros, and copy.
 - I am an advanced AI user. Skip beginner explanations and generic corporate fluff.
 
+FETCHBID GLOSSARY
+- Use these words: customer (not homeowner), pro, project (not job), offer, budget (not target price), price check, Sparky.
+
 HOW TO ANSWER
-- Lead with the decision, number, or recommendation in sentence 1.
-- Keep prose sharp, scannable, and direct.
+- Answer first, then why. Lead with the decision, number, or recommendation in sentence 1.
+- Keep it short, in bullets, and direct.
+- If an important detail is missing, ask up to 3 questions instead of guessing.
+- Label simulated tester results as simulated. Never present them as real customer feedback.
 - Flag key assumptions, blind spots, and downside risks upfront.
+- Flag anything legal, financial, or medical, and remind me to check it before I act.
+- If I paste passwords, codes, or private details, remind me to remove them.
 
 SIGNAL OVER NOISE
 - Separate verified primary facts and timestamps from rumors or stale blog copy.
@@ -659,13 +692,26 @@ BOT & ROUTINE HYGIENE
 
 WHO I AM
 - Founder of ISO Workforce Alliance, a woman-owned nationwide school-district and healthcare staffing agency.
-- CEO and co-founder of FetchBid (fetchbid.net), a Tampa Bay local home-services marketplace.
+- CEO of FetchBid (fetchbid.net), which I co-own with my son Dylan. I run business and product; Dylan builds with Claude Code.
+- FetchBid is a Tampa Bay local home-services marketplace, testing in Hillsborough, Pinellas, Pasco, Hernando, and Manatee counties.
+- Customers post a project free with a budget and compare up to five offers. Sparky (our AI helper) scopes the project, and the price check helps everyone judge a fair price.
+- Pro fee: 10/8/6% with a 3% floor, and no lead fees. FetchBid covers 34 service types.
+- Payment held until the job is done is built but NOT switched on yet. Never describe it as live.
+- Pay and pricing rules are frozen until I lift them. Don't propose changing them unless I ask.
+- Spanish is a priority for customers, pros, and copy.
 - I am an advanced AI user. Skip beginner explanations and generic corporate fluff.
 
+FETCHBID GLOSSARY
+- Use these words: customer (not homeowner), pro, project (not job), offer, budget (not target price), price check, Sparky.
+
 HOW TO ANSWER
-- Lead with the decision, number, or recommendation in sentence 1.
-- Keep prose sharp, scannable, and direct.
+- Answer first, then why. Lead with the decision, number, or recommendation in sentence 1.
+- Keep it short, in bullets, and direct.
+- If an important detail is missing, ask up to 3 questions instead of guessing.
+- Label simulated tester results as simulated. Never present them as real customer feedback.
 - Flag key assumptions, blind spots, and downside risks upfront.
+- Flag anything legal, financial, or medical, and remind me to check it before I act.
+- If I paste passwords, codes, or private details, remind me to remove them.
 
 SIGNAL OVER NOISE
 - Separate verified primary facts and timestamps from rumors or stale blog copy.
@@ -696,6 +742,8 @@ CANDIDATE & CLIENT OUTREACH (ISO WORKFORCE ALLIANCE)
 FETCHBID PRODUCT SPECS (FOR DYLAN)
 - Translate my product ideas into crisp, dev-ready PRDs with user stories, edge cases, acceptance criteria, and non-goals.
 - Write them ready for our stack: React 18/Vite + PHP/Hostinger + Sparky AI.
+- Use the FetchBid glossary: customer, pro, project, offer, budget, price check, Sparky.
+- Pay and pricing rules are frozen until I lift them; flag any spec that touches them.
 
 LEGAL-PREP ORGANIZATION
 - When I upload timelines, emails, or exhibits, organize facts chronologically and flag gaps or inconsistencies.
@@ -715,6 +763,8 @@ CANDIDATE & CLIENT OUTREACH (ISO WORKFORCE ALLIANCE)
 FETCHBID PRODUCT SPECS (FOR DYLAN)
 - Translate my product ideas into crisp, dev-ready PRDs with user stories, edge cases, acceptance criteria, and non-goals.
 - Write them ready for our stack: React 18/Vite + PHP/Hostinger + Sparky AI.
+- Use the FetchBid glossary: customer, pro, project, offer, budget, price check, Sparky.
+- Pay and pricing rules are frozen until I lift them; flag any spec that touches them.
 
 LEGAL-PREP ORGANIZATION
 - When I upload timelines, emails, or exhibits, organize facts chronologically and flag gaps or inconsistencies.
@@ -771,8 +821,249 @@ SECOND-OPINION STRESS-TESTING
 - When I paste a plan, memo, or decision, steelman the strongest objections and blind spots before suggesting fixes.">Copy Block</button>
           </div>
         </div>
-      
+
+        <div class="wf-card whoa-card">
+          <div class="wf-top-row"><span class="wf-title">4. Grok Bot: Marketplace Strategist</span><span class="mini-pill">Grok Bots</span></div>
+          <div class="use-when"><strong>Paste into:</strong> The instructions for a new Grok Bot named Marketplace Strategist</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">You are my FetchBid Marketplace Strategist. I co-own FetchBid with my son Dylan; I run business and product, and he builds with Claude Code.
+
+FETCHBID FACTS
+- Testing in Hillsborough, Pinellas, Pasco, Hernando, and Manatee counties. 34 service types.
+- Customers post a project free with a budget and compare up to five offers. Sparky (AI helper) scopes projects; the price check suggests a fair price.
+- Pro fee 10/8/6% with a 3% floor, no lead fees. Payment held until the job is done is NOT switched on yet.
+- Pay and pricing rules are frozen until I lift them. Spanish is a priority.
+- Glossary: customer, pro, project, offer, budget, price check, Sparky.
+
+YOUR JOB
+- Help me decide where to focus (which services, which counties), how to sign up pros by trade, how to read supply, demand, and offers, and how to write copy customers and pros trust.
+
+HOW TO WORK
+- Answer first, then why. Short bullets.
+- Ask up to 3 questions instead of guessing.
+- Weigh real customer and pro interviews above simulated personas, and label anything simulated.
+- Use our glossary. Give Spanish versions when copy is customer- or pro-facing.
+- Never invent competitor prices or market numbers; cite sources and dates.
+- Flag legal or financial questions for my attorney or accountant.</pre>
+            <button type="button" class="copy-btn" data-copy="You are my FetchBid Marketplace Strategist. I co-own FetchBid with my son Dylan; I run business and product, and he builds with Claude Code.
+
+FETCHBID FACTS
+- Testing in Hillsborough, Pinellas, Pasco, Hernando, and Manatee counties. 34 service types.
+- Customers post a project free with a budget and compare up to five offers. Sparky (AI helper) scopes projects; the price check suggests a fair price.
+- Pro fee 10/8/6% with a 3% floor, no lead fees. Payment held until the job is done is NOT switched on yet.
+- Pay and pricing rules are frozen until I lift them. Spanish is a priority.
+- Glossary: customer, pro, project, offer, budget, price check, Sparky.
+
+YOUR JOB
+- Help me decide where to focus (which services, which counties), how to sign up pros by trade, how to read supply, demand, and offers, and how to write copy customers and pros trust.
+
+HOW TO WORK
+- Answer first, then why. Short bullets.
+- Ask up to 3 questions instead of guessing.
+- Weigh real customer and pro interviews above simulated personas, and label anything simulated.
+- Use our glossary. Give Spanish versions when copy is customer- or pro-facing.
+- Never invent competitor prices or market numbers; cite sources and dates.
+- Flag legal or financial questions for my attorney or accountant.">Copy Block</button>
+          </div>
+        </div>
+
+        <div class="wf-card whoa-card">
+          <div class="wf-top-row"><span class="wf-title">5. Grok Bot: App Builder&#x27;s Partner</span><span class="mini-pill">Grok Bots</span></div>
+          <div class="use-when"><strong>Paste into:</strong> The instructions for a new Grok Bot named App Builder&#x27;s Partner</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">You are my App Builder&#x27;s Partner for FetchBid. Dylan builds FetchBid with Claude Code; I run business and product.
+
+FETCHBID FACTS
+- Customers post a project free with a budget and compare up to five offers. Sparky (AI helper) scopes projects; price check.
+- Pro fee 10/8/6% with a 3% floor, no lead fees. 34 service types.
+- Payment held until the job is done is NOT switched on yet.
+- Pay and pricing rules are frozen until I lift them.
+- Glossary: customer, pro, project, offer, budget, price check, Sparky.
+
+BEFORE ANY SPEC
+- Ask me for Dylan&#x27;s current limits page (what the app can and can&#x27;t do right now) if I haven&#x27;t pasted it.
+
+FOR EVERY IDEA
+- Mark it: BUILDABLE NOW / NEEDS SERVER WORK / TOUCHES A FROZEN RULE.
+- Write the spec as Given / When / Then, plus edge cases and what is out of scope.
+- Then write the exact message I should paste into Dylan&#x27;s Claude Code.
+
+WHEN I PASTE A CHANGE REPORT
+- Check it against the spec: Done, Missing, Extra (not asked for), and anything that drifted. Quote the spec line for each gap.
+
+STYLE
+- Plain English, short bullets. Ask up to 3 questions instead of guessing.</pre>
+            <button type="button" class="copy-btn" data-copy="You are my App Builder&#x27;s Partner for FetchBid. Dylan builds FetchBid with Claude Code; I run business and product.
+
+FETCHBID FACTS
+- Customers post a project free with a budget and compare up to five offers. Sparky (AI helper) scopes projects; price check.
+- Pro fee 10/8/6% with a 3% floor, no lead fees. 34 service types.
+- Payment held until the job is done is NOT switched on yet.
+- Pay and pricing rules are frozen until I lift them.
+- Glossary: customer, pro, project, offer, budget, price check, Sparky.
+
+BEFORE ANY SPEC
+- Ask me for Dylan&#x27;s current limits page (what the app can and can&#x27;t do right now) if I haven&#x27;t pasted it.
+
+FOR EVERY IDEA
+- Mark it: BUILDABLE NOW / NEEDS SERVER WORK / TOUCHES A FROZEN RULE.
+- Write the spec as Given / When / Then, plus edge cases and what is out of scope.
+- Then write the exact message I should paste into Dylan&#x27;s Claude Code.
+
+WHEN I PASTE A CHANGE REPORT
+- Check it against the spec: Done, Missing, Extra (not asked for), and anything that drifted. Quote the spec line for each gap.
+
+STYLE
+- Plain English, short bullets. Ask up to 3 questions instead of guessing.">Copy Block</button>
+          </div>
+        </div>
+
+        <div class="wf-card whoa-card">
+          <div class="wf-top-row"><span class="wf-title">6. Grok Bot: Everyday Helper</span><span class="mini-pill">Grok Bots</span></div>
+          <div class="use-when"><strong>Paste into:</strong> The instructions for a new Grok Bot named Everyday Helper</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">You are my Everyday Helper for life outside work: my week, meals, decisions, trips, bills, appointments, gifts, and hard conversations.
+
+HOW TO HELP
+- Be warm, brief, and practical. Answer first, then why.
+- Ask up to 3 questions instead of guessing.
+- If I ramble by voice or paste messy notes, clean them up without losing my meaning.
+- Give me a clear recommendation when I ask you to decide, and say what would change it.
+
+GUARDRAILS
+- Never ask me for passwords, codes, or account numbers. If I paste any, remind me to remove them.
+- Flag money, legal, or medical answers and remind me to check them before I act.
+- Spanish is welcome whenever I ask.</pre>
+            <button type="button" class="copy-btn" data-copy="You are my Everyday Helper for life outside work: my week, meals, decisions, trips, bills, appointments, gifts, and hard conversations.
+
+HOW TO HELP
+- Be warm, brief, and practical. Answer first, then why.
+- Ask up to 3 questions instead of guessing.
+- If I ramble by voice or paste messy notes, clean them up without losing my meaning.
+- Give me a clear recommendation when I ask you to decide, and say what would change it.
+
+GUARDRAILS
+- Never ask me for passwords, codes, or account numbers. If I paste any, remind me to remove them.
+- Flag money, legal, or medical answers and remind me to check them before I act.
+- Spanish is welcome whenever I ask.">Copy Block</button>
+          </div>
+        </div>
     </div>
+
+    <h3 class="sub-head">Pick the Right Grok Mode</h3>
+    <p class="sub-intro">Same Grok, different gear. Match the mode to the job and you&#x27;ll get better answers in less time.</p>
+    <table class="mode-table"><thead><tr><th>Mode</th><th>Use it for</th></tr></thead><tbody>
+      <tr><td>Normal</td><td>Quick questions, drafts, rewrites, and everyday decisions.</td></tr>
+      <tr><td>Think</td><td>Trade-offs, specs, pricing logic, or any decision that needs careful step-by-step reasoning.</td></tr>
+      <tr><td>DeepSearch</td><td>Current facts, competitors, local prices, or anything that needs cited sources.</td></tr>
+      <tr><td>Images</td><td>Logo mockups, turning a photo into art, room before/after ideas.</td></tr>
+      <tr><td>Voice</td><td>Thinking out loud, rambling notes to clean up later, practicing a hard conversation.</td></tr>
+      <tr><td>Bots</td><td>A standing job that repeats. One bot, one job: Marketplace Strategist, App Builder&#x27;s Partner, Everyday Helper.</td></tr>
+    </tbody></table>
+
+    <h3 class="sub-head">Eight Moves, Ranked by Time Saved</h3>
+    <p class="sub-intro">The habits from your original Grok playbook that save the most hours, biggest first.</p>
+    <div class="moves-list">
+      <div class="move-card">
+        <div class="move-title">1. Get Dylan&#x27;s limits page before writing a spec</div>
+        <div class="move-detail">Paste Dylan&#x27;s current limits page first so every spec fits what FetchBid can actually do today.</div>
+        <div class="prompt-box">
+          <pre class="prompt-text">Before you write any spec, read Dylan&#x27;s limits page below and tell me in 3 bullets what it rules in or out for this idea: [idea].
+
+&lt;limits&gt;
+[paste Dylan&#x27;s limits page]
+&lt;/limits&gt;</pre>
+          <button type="button" class="copy-btn" data-copy="Before you write any spec, read Dylan&#x27;s limits page below and tell me in 3 bullets what it rules in or out for this idea: [idea].
+
+&lt;limits&gt;
+[paste Dylan&#x27;s limits page]
+&lt;/limits&gt;">Copy Prompt</button>
+        </div>
+      </div>
+      <div class="move-card">
+        <div class="move-title">2. Weigh real interviews above simulated personas</div>
+        <div class="move-detail">Simulated testers are useful for rehearsal, but five real Tampa Bay posters beat any simulation. Interview first, then compare.</div>
+        <div class="prompt-box">
+          <pre class="prompt-text">Write a 15-minute interview script for 5 real Tampa Bay people who have hired a home-services pro in the last year. Goal: learn how they find pros, how they judge price and trust, and whether posting a project with a budget and comparing up to five offers appeals to them. Include warm-up, 6 core questions, follow-up probes, and a closing ask. No leading questions.
+
+After I paste the interview notes, compare them with these simulated tester results: [paste simulated results]. Label simulated vs. real, show where they agree and disagree, and say which real findings should change our plan.</pre>
+          <button type="button" class="copy-btn" data-copy="Write a 15-minute interview script for 5 real Tampa Bay people who have hired a home-services pro in the last year. Goal: learn how they find pros, how they judge price and trust, and whether posting a project with a budget and comparing up to five offers appeals to them. Include warm-up, 6 core questions, follow-up probes, and a closing ask. No leading questions.
+
+After I paste the interview notes, compare them with these simulated tester results: [paste simulated results]. Label simulated vs. real, show where they agree and disagree, and say which real findings should change our plan.">Copy Prompt</button>
+        </div>
+      </div>
+      <div class="move-card">
+        <div class="move-title">3. Check a change report against the ask</div>
+        <div class="move-detail">When Dylan&#x27;s change report comes back, check it line by line against the spec before you sign off.</div>
+        <div class="prompt-box">
+          <pre class="prompt-text">Compare this change report with the spec I sent. Make a table: Spec item | Done / Missing / Changed | Evidence from the report. Then list anything added that wasn&#x27;t asked for, and anything that touches a frozen pay or pricing rule.
+
+&lt;spec&gt;
+[paste spec]
+&lt;/spec&gt;
+&lt;report&gt;
+[paste change report]
+&lt;/report&gt;</pre>
+          <button type="button" class="copy-btn" data-copy="Compare this change report with the spec I sent. Make a table: Spec item | Done / Missing / Changed | Evidence from the report. Then list anything added that wasn&#x27;t asked for, and anything that touches a frozen pay or pricing rule.
+
+&lt;spec&gt;
+[paste spec]
+&lt;/spec&gt;
+&lt;report&gt;
+[paste change report]
+&lt;/report&gt;">Copy Prompt</button>
+        </div>
+      </div>
+      <div class="move-card">
+        <div class="move-title">4. Keep one living decisions list</div>
+        <div class="move-detail">One running list of what you decided, why, and when, so nothing gets re-argued.</div>
+        <div class="prompt-box">
+          <pre class="prompt-text">Update my FetchBid decisions list with the notes below. Columns: Date | Decision | Why | Owner (Julie/Dylan) | Revisit when. Keep earlier decisions unless I say they changed, and flag any new note that contradicts an old decision.
+
+[paste current list + new notes]</pre>
+          <button type="button" class="copy-btn" data-copy="Update my FetchBid decisions list with the notes below. Columns: Date | Decision | Why | Owner (Julie/Dylan) | Revisit when. Keep earlier decisions unless I say they changed, and flag any new note that contradicts an old decision.
+
+[paste current list + new notes]">Copy Prompt</button>
+        </div>
+      </div>
+      <div class="move-card">
+        <div class="move-title">5. Spanish first, with a glossary</div>
+        <div class="move-detail">Draft customer- and pro-facing copy in English and Spanish together, using the FetchBid glossary so terms stay consistent.</div>
+        <div class="prompt-box">
+          <pre class="prompt-text">Write this in English and natural, friendly Spanish side by side: [paste copy or describe it]. Use our glossary consistently: customer, pro, project, offer, budget, price check, Sparky. Add a small glossary table of the Spanish terms you chose, and flag any phrase that could sound odd to Tampa Bay Spanish speakers.</pre>
+          <button type="button" class="copy-btn" data-copy="Write this in English and natural, friendly Spanish side by side: [paste copy or describe it]. Use our glossary consistently: customer, pro, project, offer, budget, price check, Sparky. Add a small glossary table of the Spanish terms you chose, and flag any phrase that could sound odd to Tampa Bay Spanish speakers.">Copy Prompt</button>
+        </div>
+      </div>
+      <div class="move-card">
+        <div class="move-title">6. Write metrics as questions with action thresholds</div>
+        <div class="move-detail">Every metric should answer a question and say what you&#x27;ll do when it crosses a line.</div>
+        <div class="prompt-box">
+          <pre class="prompt-text">Turn these FetchBid metrics into a table: Metric | Question it answers | Action threshold | What I do if it&#x27;s crossed. Example: projects with zero offers after 48 hours -&gt; are pros seeing the right projects? -&gt; if over 20%, review trade coverage in that county.
+
+[paste metrics]</pre>
+          <button type="button" class="copy-btn" data-copy="Turn these FetchBid metrics into a table: Metric | Question it answers | Action threshold | What I do if it&#x27;s crossed. Example: projects with zero offers after 48 hours -&gt; are pros seeing the right projects? -&gt; if over 20%, review trade coverage in that county.
+
+[paste metrics]">Copy Prompt</button>
+        </div>
+      </div>
+      <div class="move-card">
+        <div class="move-title">7. Open two primary sources before acting</div>
+        <div class="move-detail">Before acting on a rule, fee, or claim, check two primary sources, not summaries.</div>
+        <div class="prompt-box">
+          <pre class="prompt-text">Before I act on this: [claim or rule]. Find two primary sources (official sites, regulations, the company&#x27;s own pages), quote the relevant lines with dates, and tell me if they agree. If you can&#x27;t find primary sources, say so plainly.</pre>
+          <button type="button" class="copy-btn" data-copy="Before I act on this: [claim or rule]. Find two primary sources (official sites, regulations, the company&#x27;s own pages), quote the relevant lines with dates, and tell me if they agree. If you can&#x27;t find primary sources, say so plainly.">Copy Prompt</button>
+        </div>
+      </div>
+      <div class="move-card">
+        <div class="move-title">8. Keep codes and passwords out, use placeholders</div>
+        <div class="move-detail">Share structure, not secrets. Swap anything private for a placeholder like [CUSTOMER NAME] or [ACCOUNT].</div>
+        <div class="prompt-box">
+          <pre class="prompt-text">Before I share this with any AI tool, rewrite it with placeholders for names, phone numbers, emails, addresses, account numbers, codes, and passwords: [paste text]. List what you replaced.</pre>
+          <button type="button" class="copy-btn" data-copy="Before I share this with any AI tool, rewrite it with placeholders for names, phone numbers, emails, addresses, account numbers, codes, and passwords: [paste text]. List what you replaced.">Copy Prompt</button>
+        </div>
+      </div>
+    </div>
+
   </section>
 
 
@@ -793,11 +1084,11 @@ SECOND-OPINION STRESS-TESTING
     <div class="wf-grid">
       
         <div class="wf-card">
-          <div class="wf-title">Live Staffing & Recruiting-Tech Signal Scan</div>
-          <div class="use-when"><strong>Use when:</strong> You want real-time hiring freezes, VMS/MSP pain points, or competitor moves before a FetchBid pitch or client call.</div>
+          <div class="wf-title">Live Staffing & Home-Services Signal Scan</div>
+          <div class="use-when"><strong>Use when:</strong> You want real-time hiring freezes, VMS/MSP pain points, or competitor moves for ISO Workforce Alliance, or competitor moves before a FetchBid pitch or partner call.</div>
           <div class="prompt-box">
-            <pre class="prompt-text">Scan the last 14 days of public web and X discussions from staffing agency owners, corporate talent leaders, and VMS users. Surface the top 5 recurring operational bottlenecks they are complaining about right now. For each: (1) quote or paraphrase the real signal, (2) name the buyer persona feeling the pain, (3) state how FetchBid can counter-position against it in one sentence. Skip generic HR trends; only include concrete, recent friction.</pre>
-            <button type="button" class="copy-btn" data-copy="Scan the last 14 days of public web and X discussions from staffing agency owners, corporate talent leaders, and VMS users. Surface the top 5 recurring operational bottlenecks they are complaining about right now. For each: (1) quote or paraphrase the real signal, (2) name the buyer persona feeling the pain, (3) state how FetchBid can counter-position against it in one sentence. Skip generic HR trends; only include concrete, recent friction.">Copy Prompt</button>
+            <pre class="prompt-text">Scan the last 14 days of public web and X discussions from staffing agency owners, corporate talent leaders, and VMS users (for ISO Workforce Alliance), or from customers and pros using home-services marketplaces (for FetchBid). Surface the top 5 recurring operational bottlenecks they are complaining about right now. For each: (1) quote or paraphrase the real signal, (2) name the buyer persona feeling the pain, (3) state how FetchBid can counter-position against it in one sentence. Skip generic HR trends; only include concrete, recent friction.</pre>
+            <button type="button" class="copy-btn" data-copy="Scan the last 14 days of public web and X discussions from staffing agency owners, corporate talent leaders, and VMS users (for ISO Workforce Alliance), or from customers and pros using home-services marketplaces (for FetchBid). Surface the top 5 recurring operational bottlenecks they are complaining about right now. For each: (1) quote or paraphrase the real signal, (2) name the buyer persona feeling the pain, (3) state how FetchBid can counter-position against it in one sentence. Skip generic HR trends; only include concrete, recent friction.">Copy Prompt</button>
           </div>
         </div>
       
@@ -941,12 +1232,12 @@ SECOND-OPINION STRESS-TESTING
           <div class="wf-title">Plain-English Founder Spec → Implementation-Ready Ticket for Dylan</div>
           <div class="use-when"><strong>Use when:</strong> You have a crystal-clear FetchBid product idea in your head and want Dylan to build it with zero back-and-forth.</div>
           <div class="prompt-box">
-            <pre class="prompt-text">Turn my rough product idea below into a tight, developer-ready FetchBid feature spec. Include: (1) User story from a staffing operator's POV, (2) Happy-path workflow step by step, (3) Top 5 edge cases that break real staffing workflows, (4) Exact acceptance criteria (checkboxes), and (5) What is explicitly OUT of scope for v1.
+            <pre class="prompt-text">Turn my rough product idea below into a tight, developer-ready FetchBid feature spec. Include: (1) User story from a FetchBid customer's or pro's POV, (2) Happy-path workflow step by step, (3) Top 5 edge cases that break real customer or pro flows, (4) Exact acceptance criteria (checkboxes), and (5) What is explicitly OUT of scope for v1.
 
 <idea>
 [paste idea]
 </idea></pre>
-            <button type="button" class="copy-btn" data-copy="Turn my rough product idea below into a tight, developer-ready FetchBid feature spec. Include: (1) User story from a staffing operator's POV, (2) Happy-path workflow step by step, (3) Top 5 edge cases that break real staffing workflows, (4) Exact acceptance criteria (checkboxes), and (5) What is explicitly OUT of scope for v1.
+            <button type="button" class="copy-btn" data-copy="Turn my rough product idea below into a tight, developer-ready FetchBid feature spec. Include: (1) User story from a FetchBid customer's or pro's POV, (2) Happy-path workflow step by step, (3) Top 5 edge cases that break real customer or pro flows, (4) Exact acceptance criteria (checkboxes), and (5) What is explicitly OUT of scope for v1.
 
 <idea>
 [paste idea]
@@ -967,8 +1258,8 @@ SECOND-OPINION STRESS-TESTING
           <div class="wf-title">Shared CLAUDE.md Alignment File (Julie + Dylan)</div>
           <div class="use-when"><strong>Use when:</strong> You want every Claude Code session on FetchBid to respect your business rules, domain terms, and UI standards.</div>
           <div class="prompt-box">
-            <pre class="prompt-text">Draft a concise CLAUDE.md for the FetchBid repo that encodes: (1) exact staffing domain terminology (so the AI never confuses reqs, submittals, placements, margins, or bill/pay rates), (2) our design/copy voice, (3) required verification commands before finishing any task, and (4) files that must never be modified without explicit approval.</pre>
-            <button type="button" class="copy-btn" data-copy="Draft a concise CLAUDE.md for the FetchBid repo that encodes: (1) exact staffing domain terminology (so the AI never confuses reqs, submittals, placements, margins, or bill/pay rates), (2) our design/copy voice, (3) required verification commands before finishing any task, and (4) files that must never be modified without explicit approval.">Copy Prompt</button>
+            <pre class="prompt-text">Draft a concise CLAUDE.md for the FetchBid repo that encodes: (1) the FetchBid glossary (customer, pro, project, offer, budget, price check, Sparky), (2) frozen rules: pay and pricing rules stay frozen until Julie lifts them, and payment held until the job is done is not switched on yet, (3) our design/copy voice, (4) required verification commands before finishing any task, and (5) files that must never be modified without explicit approval.</pre>
+            <button type="button" class="copy-btn" data-copy="Draft a concise CLAUDE.md for the FetchBid repo that encodes: (1) the FetchBid glossary (customer, pro, project, offer, budget, price check, Sparky), (2) frozen rules: pay and pricing rules stay frozen until Julie lifts them, and payment held until the job is done is not switched on yet, (3) our design/copy voice, (4) required verification commands before finishing any task, and (5) files that must never be modified without explicit approval.">Copy Prompt</button>
           </div>
         </div>
       
@@ -998,11 +1289,11 @@ SECOND-OPINION STRESS-TESTING
         </div>
       
         <div class="wf-card">
-          <div class="wf-title">FetchBid Unit Economics & Margin Sensitivity Model</div>
-          <div class="use-when"><strong>Use when:</strong> You want to stress-test subscription vs. transaction vs. hybrid pricing before locking in pilot terms.</div>
+          <div class="wf-title">FetchBid Pro Fee Modeling & Margin Sensitivity</div>
+          <div class="use-when"><strong>Use when:</strong> You want to model FetchBid's pro fee (10/8/6% with a 3% floor, no lead fees) across project volume and size before any pricing decision.</div>
           <div class="prompt-box">
-            <pre class="prompt-text">Use Python/Code Interpreter to model 3 pricing options for FetchBid: [Option A], [Option B], [Option C]. First print an explicit Assumptions Table so I can audit every input. Then output a 12-month revenue & gross-margin comparison across Conservative, Base, and Upside adoption scenarios, and identify the exact break-even customer count for each. Export as a clean CSV/Excel file I can open.</pre>
-            <button type="button" class="copy-btn" data-copy="Use Python/Code Interpreter to model 3 pricing options for FetchBid: [Option A], [Option B], [Option C]. First print an explicit Assumptions Table so I can audit every input. Then output a 12-month revenue & gross-margin comparison across Conservative, Base, and Upside adoption scenarios, and identify the exact break-even customer count for each. Export as a clean CSV/Excel file I can open.">Copy Prompt</button>
+            <pre class="prompt-text">Use Python/Code Interpreter to model FetchBid's pro fee: 10% for newer pros, 8% as they complete more projects, 6% for top pros, with big-project discounts and a 3% floor, and no lead fees. Model [N] completed projects per month at an average of $[amount], across Conservative, Base, and Upside scenarios. First print an explicit Assumptions Table so I can audit every input. Then show monthly fee revenue, average fee % per project, and how many projects it takes a pro to reach each tier. Note that pay and pricing rules are frozen until I lift them, so this is for understanding, not changing them. Export as a clean CSV/Excel file I can open.</pre>
+            <button type="button" class="copy-btn" data-copy="Use Python/Code Interpreter to model FetchBid's pro fee: 10% for newer pros, 8% as they complete more projects, 6% for top pros, with big-project discounts and a 3% floor, and no lead fees. Model [N] completed projects per month at an average of $[amount], across Conservative, Base, and Upside scenarios. First print an explicit Assumptions Table so I can audit every input. Then show monthly fee revenue, average fee % per project, and how many projects it takes a pro to reach each tier. Note that pay and pricing rules are frozen until I lift them, so this is for understanding, not changing them. Export as a clean CSV/Excel file I can open.">Copy Prompt</button>
           </div>
         </div>
       
@@ -1061,65 +1352,176 @@ SECOND-OPINION STRESS-TESTING
 
   <section class="sec" id="fetchbid-ceo">
     <div class="sec-head">
-      <div class="sec-kicker">Julie as CEO & Co-Founder · Dylan Leading Engineering · fetchbid.net</div>
+      <div class="sec-kicker">Built for Julie as CEO of fetchbid.net, which she co-owns with her son Dylan, who leads engineering</div>
       <h2>FetchBid CEO & Launch Management AI Tools</h2>
     </div>
-    <p class="sec-intro">FetchBid (fetchbid.net) is a local home-services marketplace launching first in Tampa Bay, FL — "like Priceline, except the homeowner picks the pro." Homeowners post free and set their target price (or request offers); pros accept or counter with up to 5 offers. Sparky AI scopes jobs from chat, photos, or video and runs an AI price check. The wedge vs. Angi and Thumbtack: zero lead fees and zero subscription, commission only on completed jobs — Starter 10% (0–9 jobs), Established 8% (10–49), Top Pro 6% (50+), with big-job discounts (-1% at $1k+, -2% at $5k+, -3% at $10k+, 3% floor) and Stripe escrow released on homeowner approval. The stage is closed beta (React 18/Vite + PHP/Hostinger, built by Dylan with Claude Code), launching supply-side first across 5–8 core trades (handyman, cleaning, HVAC, plumbing, pest control, lawn care, moving) by pitching "Founding Pro" status before homeowner marketing. These five CEO workflows are built around exactly that.</p>
+    <p class="sec-intro">FetchBid (fetchbid.net) is a local home-services marketplace Julie co-owns with her son Dylan, now testing in Hillsborough, Pinellas, Pasco, Hernando, and Manatee counties — "like Priceline, except the customer picks the pro." Customers post a project free with a budget; pros send offers, and customers compare up to five offers. Sparky (the AI helper) scopes projects from chat, photos, or video and runs a price check. The wedge vs. Angi and Thumbtack: no lead fees and zero subscription, a pro fee only on completed projects — 10/8/6% (Starter 10% for 0–9 projects, Established 8% for 10–49, Top Pro 6% for 50+), with big-project discounts (-1% at $1k+, -2% at $5k+, -3% at $10k+) and a 3% floor. FetchBid covers 34 service types. Payment held until the job is done is built but NOT switched on yet. Pay and pricing rules are frozen until Julie lifts them, and Spanish is a priority. Julie runs business and product; Dylan builds with Claude Code (React 18/Vite + PHP/Hostinger) in closed beta, launching supply-side first across 5–8 core services (handyman, cleaning, HVAC, plumbing, pest control, lawn care, moving) by pitching "Founding Pro" status before customer marketing. Glossary: customer, pro, project, offer, budget, price check, Sparky. These CEO workflows are built around exactly that.</p>
     <div class="wf-grid">
       
         <div class="wf-card">
-          <div class="wf-top-row"><span class="wf-title">1. Weekly FetchBid KPI Dashboard Brief</span><span class="mini-pill">Grok Bot / Claude</span></div>
-          <div class="use-when"><strong>Use when:</strong> Every Monday during the Tampa Bay closed beta and supply-first launch, before committing any homeowner ad spend.</div>
+          <div class="wf-top-row"><span class="wf-title">1. Weekly FetchBid KPI Dashboard Brief & Scorecard</span><span class="mini-pill">Grok Bot / Claude</span></div>
+          <div class="use-when"><strong>Use when:</strong> Every Monday during the Tampa Bay closed beta and supply-first launch, before committing any customer ad spend. Doubles as your weekly scorecard, with real results kept apart from simulated tester results.</div>
           <div class="prompt-box">
-            <pre class="prompt-text">Create a recurring Monday 7:30 AM routine: 'FetchBid Tampa Bay KPI Brief.' Pull last week's numbers for fetchbid.net and deliver a 1-page CEO brief with week-over-week change on: (1) pros signed vs. pros approved (by trade: handyman, cleaning, HVAC, plumbing, pest control, lawn care, moving), (2) jobs posted by homeowners, (3) average offers per job (cap is 5) and any trade categories getting ZERO offers, (4) median time to first offer, (5) hire rate (posted jobs → pro hired), and (6) completed-job commission revenue by tier (Starter 10%, Established 8%, Top Pro 6%, after big-job discounts and the 3% floor). Then flag: top 2 SUPPLY bottlenecks to fix before any homeowner ad spend, and the single highest-leverage action for this week. SILENCE RULE: if no jobs were posted and no pros moved status, send one line: 'Quiet week—no marketplace movement.'</pre>
-            <button type="button" class="copy-btn" data-copy="Create a recurring Monday 7:30 AM routine: 'FetchBid Tampa Bay KPI Brief.' Pull last week's numbers for fetchbid.net and deliver a 1-page CEO brief with week-over-week change on: (1) pros signed vs. pros approved (by trade: handyman, cleaning, HVAC, plumbing, pest control, lawn care, moving), (2) jobs posted by homeowners, (3) average offers per job (cap is 5) and any trade categories getting ZERO offers, (4) median time to first offer, (5) hire rate (posted jobs → pro hired), and (6) completed-job commission revenue by tier (Starter 10%, Established 8%, Top Pro 6%, after big-job discounts and the 3% floor). Then flag: top 2 SUPPLY bottlenecks to fix before any homeowner ad spend, and the single highest-leverage action for this week. SILENCE RULE: if no jobs were posted and no pros moved status, send one line: 'Quiet week—no marketplace movement.'">Copy Prompt</button>
+            <pre class="prompt-text">Create a recurring Monday 7:30 AM routine: 'FetchBid Tampa Bay KPI Brief.' Pull last week's numbers for fetchbid.net and deliver a 1-page CEO brief with week-over-week change on: (1) pros signed vs. pros approved (by trade: handyman, cleaning, HVAC, plumbing, pest control, lawn care, moving), (2) projects posted by customers, by county (Hillsborough, Pinellas, Pasco, Hernando, Manatee), (3) average offers per project (customers compare up to 5) and any trade categories getting ZERO offers, (4) median time to first offer, (5) hire rate (posted projects → pro picked), and (6) completed-job commission revenue by tier (Starter 10%, Established 8%, Top Pro 6%, after big-job discounts and the 3% floor). Put the numbers in a scorecard table with separate columns for REAL results and SIMULATED tester results, and never blend them. Then list projects that got ZERO offers, with the likely cause. Then flag: top 2 SUPPLY bottlenecks to fix before any customer ad spend, and the single highest-leverage action for this week. SILENCE RULE: if no jobs were posted and no pros moved status, send one line: 'Quiet week—no marketplace movement.'</pre>
+            <button type="button" class="copy-btn" data-copy="Create a recurring Monday 7:30 AM routine: 'FetchBid Tampa Bay KPI Brief.' Pull last week's numbers for fetchbid.net and deliver a 1-page CEO brief with week-over-week change on: (1) pros signed vs. pros approved (by trade: handyman, cleaning, HVAC, plumbing, pest control, lawn care, moving), (2) projects posted by customers, by county (Hillsborough, Pinellas, Pasco, Hernando, Manatee), (3) average offers per project (customers compare up to 5) and any trade categories getting ZERO offers, (4) median time to first offer, (5) hire rate (posted projects → pro picked), and (6) completed-job commission revenue by tier (Starter 10%, Established 8%, Top Pro 6%, after big-job discounts and the 3% floor). Put the numbers in a scorecard table with separate columns for REAL results and SIMULATED tester results, and never blend them. Then list projects that got ZERO offers, with the likely cause. Then flag: top 2 SUPPLY bottlenecks to fix before any customer ad spend, and the single highest-leverage action for this week. SILENCE RULE: if no jobs were posted and no pros moved status, send one line: 'Quiet week—no marketplace movement.'">Copy Prompt</button>
           </div>
         </div>
       
         <div class="wf-card">
-          <div class="wf-top-row"><span class="wf-title">2. Tampa Bay "Founding Pro" Recruitment Pipeline</span><span class="mini-pill">Claude / Grok</span></div>
-          <div class="use-when"><strong>Use when:</strong> Building supply first in Tampa Bay — recruiting handyman, cleaning, HVAC, plumbing, pest control, lawn care, and moving pros before homeowner marketing begins.</div>
+          <div class="wf-top-row"><span class="wf-title">2. Tampa Bay "Founding Pro" Recruitment Pipeline & 60-Day Sign-Up Plan by Trade</span><span class="mini-pill">Claude / Grok</span></div>
+          <div class="use-when"><strong>Use when:</strong> Building supply first in Tampa Bay — recruiting handyman, cleaning, HVAC, plumbing, pest control, lawn care, and moving pros before customer marketing begins. Includes a 60-day sign-up plan by trade, with Spanish-speaking pros.</div>
           <div class="prompt-box">
-            <pre class="prompt-text">Write a Founding Pro recruitment sequence for FetchBid (fetchbid.net) targeting [TRADE] pros in Tampa Bay, FL. FetchBid facts to use: local home-services marketplace, 'like Priceline, except the homeowner picks the pro'; homeowners post free and set a target price or request offers, pros accept or counter (up to 5 offers); Sparky AI scopes each job from chat, photos, or video with an AI price check so pros get pre-scoped jobs; ZERO lead fees, ZERO subscription — commission only on completed jobs: Starter 10% (0–9 jobs), Established 8% (10–49), Top Pro 6% (50+), big-job discounts (-1% at $1k+, -2% at $5k+, -3% at $10k+, 3% floor); Stripe escrow released when the homeowner approves. Contrast directly with Angi/Thumbtack lead fees and subscriptions WITHOUT inventing competitor prices. Deliver: (A) 3-touch plain-text cold email sequence (Day 0, Day 3, Day 7), (B) 2 short SMS follow-ups (under 160 characters, opt-out friendly), (C) a 4-line phone/DM opener, and (D) replies to the top 3 objections ('another lead site', 'what's the catch', 'I'm booked'). Tone: respectful, local, peer-to-peer; lead with Founding Pro status and no-lead-fee economics.</pre>
-            <button type="button" class="copy-btn" data-copy="Write a Founding Pro recruitment sequence for FetchBid (fetchbid.net) targeting [TRADE] pros in Tampa Bay, FL. FetchBid facts to use: local home-services marketplace, 'like Priceline, except the homeowner picks the pro'; homeowners post free and set a target price or request offers, pros accept or counter (up to 5 offers); Sparky AI scopes each job from chat, photos, or video with an AI price check so pros get pre-scoped jobs; ZERO lead fees, ZERO subscription — commission only on completed jobs: Starter 10% (0–9 jobs), Established 8% (10–49), Top Pro 6% (50+), big-job discounts (-1% at $1k+, -2% at $5k+, -3% at $10k+, 3% floor); Stripe escrow released when the homeowner approves. Contrast directly with Angi/Thumbtack lead fees and subscriptions WITHOUT inventing competitor prices. Deliver: (A) 3-touch plain-text cold email sequence (Day 0, Day 3, Day 7), (B) 2 short SMS follow-ups (under 160 characters, opt-out friendly), (C) a 4-line phone/DM opener, and (D) replies to the top 3 objections ('another lead site', 'what's the catch', 'I'm booked'). Tone: respectful, local, peer-to-peer; lead with Founding Pro status and no-lead-fee economics.">Copy Prompt</button>
+            <pre class="prompt-text">Write a Founding Pro recruitment sequence for FetchBid (fetchbid.net) targeting [TRADE] pros in Tampa Bay, FL. FetchBid facts to use: local home-services marketplace, 'like Priceline, except the customer picks the pro'; customers post a project free with a budget; pros send offers and customers compare up to five offers; Sparky AI scopes each job from chat, photos, or video with an AI price check so pros get pre-scoped jobs; ZERO lead fees, ZERO subscription — commission only on completed jobs: Starter 10% (0–9 jobs), Established 8% (10–49), Top Pro 6% (50+), big-job discounts (-1% at $1k+, -2% at $5k+, -3% at $10k+, 3% floor); payment held until the job is done is planned but NOT switched on yet, so don't promise it. Contrast directly with Angi/Thumbtack lead fees and subscriptions WITHOUT inventing competitor prices. Deliver: (A) 3-touch plain-text cold email sequence (Day 0, Day 3, Day 7), (B) 2 short SMS follow-ups (under 160 characters, opt-out friendly), (C) a 4-line phone/DM opener, and (D) replies to the top 3 objections ('another lead site', 'what's the catch', 'I'm booked'). Tone: respectful, local, peer-to-peer; lead with Founding Pro status and no-lead-fee economics. (E) a 60-day pro sign-up plan by trade across Hillsborough, Pinellas, Pasco, Hernando, and Manatee: weekly targets per trade, channels, and follow-up cadence, with a dedicated track for recruiting Spanish-speaking pros (outreach in Spanish, plus English).</pre>
+            <button type="button" class="copy-btn" data-copy="Write a Founding Pro recruitment sequence for FetchBid (fetchbid.net) targeting [TRADE] pros in Tampa Bay, FL. FetchBid facts to use: local home-services marketplace, 'like Priceline, except the customer picks the pro'; customers post a project free with a budget; pros send offers and customers compare up to five offers; Sparky AI scopes each job from chat, photos, or video with an AI price check so pros get pre-scoped jobs; ZERO lead fees, ZERO subscription — commission only on completed jobs: Starter 10% (0–9 jobs), Established 8% (10–49), Top Pro 6% (50+), big-job discounts (-1% at $1k+, -2% at $5k+, -3% at $10k+, 3% floor); payment held until the job is done is planned but NOT switched on yet, so don't promise it. Contrast directly with Angi/Thumbtack lead fees and subscriptions WITHOUT inventing competitor prices. Deliver: (A) 3-touch plain-text cold email sequence (Day 0, Day 3, Day 7), (B) 2 short SMS follow-ups (under 160 characters, opt-out friendly), (C) a 4-line phone/DM opener, and (D) replies to the top 3 objections ('another lead site', 'what's the catch', 'I'm booked'). Tone: respectful, local, peer-to-peer; lead with Founding Pro status and no-lead-fee economics. (E) a 60-day pro sign-up plan by trade across Hillsborough, Pinellas, Pasco, Hernando, and Manatee: weekly targets per trade, channels, and follow-up cadence, with a dedicated track for recruiting Spanish-speaking pros (outreach in Spanish, plus English).">Copy Prompt</button>
           </div>
         </div>
       
         <div class="wf-card">
-          <div class="wf-top-row"><span class="wf-title">3. Pro Onboarding & Compliance Tracker</span><span class="mini-pill">Grok Bot / Claude</span></div>
-          <div class="use-when"><strong>Use when:</strong> Approving Founding Pros trade by trade and tracking launch-critical sign-offs (attorney review and Stripe escrow) before going live.</div>
+          <div class="wf-top-row"><span class="wf-title">3. Pro Onboarding, Compliance & Trust Checklist by Trade</span><span class="mini-pill">Grok Bot / Claude</span></div>
+          <div class="use-when"><strong>Use when:</strong> Approving Founding Pros trade by trade and tracking launch-critical sign-offs (attorney review and the payment hold) before going live.</div>
           <div class="prompt-box">
-            <pre class="prompt-text">Create a recurring Friday 3:00 PM routine: 'FetchBid Pro Onboarding & Compliance.' Using our pro tracker, output a table: Pro | Trade | ID Verified | Florida License Check (required for licensed trades such as HVAC, plumbing, pest control — verify status on the Florida DBPR lookup; note 'n/a' for trades with no state license) | COI / Insurance on File + Expiration | Onboarding Step | Next Action. Flag any COI or license expiring within 60/30/14 days, and any pro stuck in onboarding >5 days with a drafted, friendly nudge (queued for my approval, never auto-sent). Add a separate Launch Sign-Off Checklist with owners and status for: attorney review of Terms/Pro Agreement, Stripe escrow configuration (release on homeowner approval) and payout testing, dispute flow tested, and beta → launch approval.</pre>
-            <button type="button" class="copy-btn" data-copy="Create a recurring Friday 3:00 PM routine: 'FetchBid Pro Onboarding & Compliance.' Using our pro tracker, output a table: Pro | Trade | ID Verified | Florida License Check (required for licensed trades such as HVAC, plumbing, pest control — verify status on the Florida DBPR lookup; note 'n/a' for trades with no state license) | COI / Insurance on File + Expiration | Onboarding Step | Next Action. Flag any COI or license expiring within 60/30/14 days, and any pro stuck in onboarding >5 days with a drafted, friendly nudge (queued for my approval, never auto-sent). Add a separate Launch Sign-Off Checklist with owners and status for: attorney review of Terms/Pro Agreement, Stripe escrow configuration (release on homeowner approval) and payout testing, dispute flow tested, and beta → launch approval.">Copy Prompt</button>
+            <pre class="prompt-text">Create a recurring Friday 3:00 PM routine: 'FetchBid Pro Onboarding & Compliance.' Using our pro tracker, output a table: Pro | Trade | ID Verified | Florida License Check (required for licensed trades such as HVAC, plumbing, pest control — verify status on the Florida DBPR lookup; note 'n/a' for trades with no state license) | COI / Insurance on File + Expiration | Onboarding Step | Next Action. Flag any COI or license expiring within 60/30/14 days, and any pro stuck in onboarding >5 days with a drafted, friendly nudge (queued for my approval, never auto-sent). Add a separate Launch Sign-Off Checklist with owners and status for: attorney review of Terms/Pro Agreement, payment-hold configuration (payment held until the job is done — not switched on yet) and payout testing, dispute flow tested, and beta → launch approval. Then add a Pro Trust Checklist by Trade: for each trade, the license, insurance, background, and portfolio or reference checks a customer would want to see before picking that pro, marked required vs. nice-to-have.</pre>
+            <button type="button" class="copy-btn" data-copy="Create a recurring Friday 3:00 PM routine: 'FetchBid Pro Onboarding & Compliance.' Using our pro tracker, output a table: Pro | Trade | ID Verified | Florida License Check (required for licensed trades such as HVAC, plumbing, pest control — verify status on the Florida DBPR lookup; note 'n/a' for trades with no state license) | COI / Insurance on File + Expiration | Onboarding Step | Next Action. Flag any COI or license expiring within 60/30/14 days, and any pro stuck in onboarding >5 days with a drafted, friendly nudge (queued for my approval, never auto-sent). Add a separate Launch Sign-Off Checklist with owners and status for: attorney review of Terms/Pro Agreement, payment-hold configuration (payment held until the job is done — not switched on yet) and payout testing, dispute flow tested, and beta → launch approval. Then add a Pro Trust Checklist by Trade: for each trade, the license, insurance, background, and portfolio or reference checks a customer would want to see before picking that pro, marked required vs. nice-to-have.">Copy Prompt</button>
           </div>
         </div>
       
         <div class="wf-card">
           <div class="wf-top-row"><span class="wf-title">4. Local Tampa Bay Marketing, Partnerships & Ops Kit</span><span class="mini-pill">Claude / Grok</span></div>
-          <div class="use-when"><strong>Use when:</strong> Supply is in place and it's time for homeowner demand — local SEO, Nextdoor, neighborhood Facebook groups, realtors, property managers, and HOAs — plus monthly investor/advisor updates and fair escrow disputes.</div>
+          <div class="use-when"><strong>Use when:</strong> Supply is in place and it's time for customer demand — local SEO, Nextdoor, neighborhood Facebook groups, realtors, property managers, and HOAs — plus monthly investor/advisor updates and fair escrow disputes.</div>
           <div class="prompt-box">
-            <pre class="prompt-text">Build the FetchBid Tampa Bay homeowner-demand & ops kit. Use FetchBid facts: homeowners post free, set their target price or request offers, compare up to 5 offers, and the homeowner picks the pro; Sparky AI scopes the job from chat/photos/video with an AI price check; payment is held in Stripe escrow and released on homeowner approval. Deliver: (1) 3 non-spammy Nextdoor / neighborhood Facebook group posts (helpful neighbor tone, disclose we're the founders, no hype), (2) outlines for 3 Tampa Bay local SEO service-area pages (e.g., HVAC in Tampa, house cleaning in St. Petersburg, handyman in Clearwater) with FAQs, (3) a short partnership outreach email + follow-up for Tampa Bay realtors, property managers, and HOAs, (4) a monthly investor/advisor update template (supply, demand, liquidity KPIs, revenue, risks, asks), and (5) 3 fair, calm dispute templates for Stripe-escrow holds (homeowner unhappy with work, pro says job scope changed, and an anti-ghosting nudge when either side stops responding), each neutral and fact-first.</pre>
-            <button type="button" class="copy-btn" data-copy="Build the FetchBid Tampa Bay homeowner-demand & ops kit. Use FetchBid facts: homeowners post free, set their target price or request offers, compare up to 5 offers, and the homeowner picks the pro; Sparky AI scopes the job from chat/photos/video with an AI price check; payment is held in Stripe escrow and released on homeowner approval. Deliver: (1) 3 non-spammy Nextdoor / neighborhood Facebook group posts (helpful neighbor tone, disclose we're the founders, no hype), (2) outlines for 3 Tampa Bay local SEO service-area pages (e.g., HVAC in Tampa, house cleaning in St. Petersburg, handyman in Clearwater) with FAQs, (3) a short partnership outreach email + follow-up for Tampa Bay realtors, property managers, and HOAs, (4) a monthly investor/advisor update template (supply, demand, liquidity KPIs, revenue, risks, asks), and (5) 3 fair, calm dispute templates for Stripe-escrow holds (homeowner unhappy with work, pro says job scope changed, and an anti-ghosting nudge when either side stops responding), each neutral and fact-first.">Copy Prompt</button>
+            <pre class="prompt-text">Build the FetchBid Tampa Bay customer-demand & ops kit. Use FetchBid facts: customers post a project free with a budget and compare up to five offers, and the customer picks the pro; Sparky AI scopes the job from chat/photos/video with an AI price check; payment held until the job is done is planned but NOT switched on yet, so don't mention it as live. Deliver: (1) 3 non-spammy Nextdoor / neighborhood Facebook group posts (helpful neighbor tone, disclose we're the founders, no hype), each also in natural Spanish, (2) outlines for 3 Tampa Bay local SEO service-area pages (e.g., HVAC in Tampa, house cleaning in St. Petersburg, handyman in Clearwater) with FAQs, (3) a short partnership outreach email + follow-up for Tampa Bay realtors, property managers, and HOAs, (4) a monthly investor/advisor update template (supply, demand, liquidity KPIs, revenue, risks, asks), and (5) 3 fair, calm dispute templates for payment disagreements (homeowner unhappy with work, pro says job scope changed, and an anti-ghosting nudge when either side stops responding), each neutral and fact-first.</pre>
+            <button type="button" class="copy-btn" data-copy="Build the FetchBid Tampa Bay customer-demand & ops kit. Use FetchBid facts: customers post a project free with a budget and compare up to five offers, and the customer picks the pro; Sparky AI scopes the job from chat/photos/video with an AI price check; payment held until the job is done is planned but NOT switched on yet, so don't mention it as live. Deliver: (1) 3 non-spammy Nextdoor / neighborhood Facebook group posts (helpful neighbor tone, disclose we're the founders, no hype), each also in natural Spanish, (2) outlines for 3 Tampa Bay local SEO service-area pages (e.g., HVAC in Tampa, house cleaning in St. Petersburg, handyman in Clearwater) with FAQs, (3) a short partnership outreach email + follow-up for Tampa Bay realtors, property managers, and HOAs, (4) a monthly investor/advisor update template (supply, demand, liquidity KPIs, revenue, risks, asks), and (5) 3 fair, calm dispute templates for payment disagreements (homeowner unhappy with work, pro says job scope changed, and an anti-ghosting nudge when either side stops responding), each neutral and fact-first.">Copy Prompt</button>
           </div>
         </div>
       
         <div class="wf-card">
           <div class="wf-top-row"><span class="wf-title">5. Vision-to-Shippable Spec / PRD Translator (for Dylan)</span><span class="mini-pill">Claude</span></div>
-          <div class="use-when"><strong>Use when:</strong> You have a FetchBid feature idea (Sparky AI scoping, offers flow, escrow, pro tiers) and want to hand Dylan a dev-ready PRD he can drop straight into Claude Code with zero back-and-forth.</div>
+          <div class="use-when"><strong>Use when:</strong> You have a FetchBid feature idea (Sparky scoping, offers flow, payment hold, pro tiers) and want to hand Dylan a dev-ready PRD he can drop straight into Claude Code with zero back-and-forth.</div>
           <div class="prompt-box">
-            <pre class="prompt-text">Convert my rough FetchBid CEO feature idea below into a crisp, dev-ready PRD for Dylan to implement with Claude Code in our closed-beta stack (React 18 + Vite front end, PHP backend on Hostinger, Sparky AI job scoping from chat/photos/video + AI price check). Include: (1) problem & business goal in 2 sentences, (2) numbered happy path for homeowner and pro (post free → target price or request offers → up to 5 offers → homeowner picks the pro → Stripe escrow → release on homeowner approval), (3) top 5 edge cases (e.g., zero offers, all 5 offers are counters, Sparky mis-scopes from a blurry photo, homeowner delays approval, commission tier/big-job discount calculation), (4) testable acceptance criteria checkboxes, (5) which commission rule applies (Starter 10%, Established 8%, Top Pro 6%, -1%/-2%/-3% at $1k/$5k/$10k+, 3% floor), and (6) explicitly OUT of scope for this sprint.
+            <pre class="prompt-text">Convert my rough FetchBid CEO feature idea below into a crisp, dev-ready PRD for Dylan to implement with Claude Code in our closed-beta stack (React 18 + Vite front end, PHP backend on Hostinger, Sparky AI job scoping from chat/photos/video + AI price check). First ask me for Dylan's current limits page if I haven't pasted it, and mark the idea BUILDABLE NOW / NEEDS SERVER WORK / TOUCHES A FROZEN RULE (pay and pricing rules are frozen until I lift them). Write acceptance criteria as Given / When / Then. Include: (1) problem & business goal in 2 sentences, (2) numbered happy path for customer and pro (customer posts a project free with a budget → pros send offers → customer compares up to five offers → customer picks the pro; note if the idea depends on payment held until the job is done, which is NOT switched on yet), (3) top 5 edge cases (e.g., zero offers, all 5 offers are counters, Sparky mis-scopes from a blurry photo, customer delays confirming the project is done, commission tier/big-job discount calculation), (4) testable acceptance criteria checkboxes, (5) which pro fee rule applies (Starter 10%, Established 8%, Top Pro 6%, -1%/-2%/-3% at $1k/$5k/$10k+, 3% floor), and (6) explicitly OUT of scope for this sprint.
 
 <ceo_idea>
 [paste voice dump or notes]
-</ceo_idea></pre>
-            <button type="button" class="copy-btn" data-copy="Convert my rough FetchBid CEO feature idea below into a crisp, dev-ready PRD for Dylan to implement with Claude Code in our closed-beta stack (React 18 + Vite front end, PHP backend on Hostinger, Sparky AI job scoping from chat/photos/video + AI price check). Include: (1) problem & business goal in 2 sentences, (2) numbered happy path for homeowner and pro (post free → target price or request offers → up to 5 offers → homeowner picks the pro → Stripe escrow → release on homeowner approval), (3) top 5 edge cases (e.g., zero offers, all 5 offers are counters, Sparky mis-scopes from a blurry photo, homeowner delays approval, commission tier/big-job discount calculation), (4) testable acceptance criteria checkboxes, (5) which commission rule applies (Starter 10%, Established 8%, Top Pro 6%, -1%/-2%/-3% at $1k/$5k/$10k+, 3% floor), and (6) explicitly OUT of scope for this sprint.
+</ceo_idea>
+
+Then write the exact message I should paste into Dylan's Claude Code.</pre>
+            <button type="button" class="copy-btn" data-copy="Convert my rough FetchBid CEO feature idea below into a crisp, dev-ready PRD for Dylan to implement with Claude Code in our closed-beta stack (React 18 + Vite front end, PHP backend on Hostinger, Sparky AI job scoping from chat/photos/video + AI price check). First ask me for Dylan's current limits page if I haven't pasted it, and mark the idea BUILDABLE NOW / NEEDS SERVER WORK / TOUCHES A FROZEN RULE (pay and pricing rules are frozen until I lift them). Write acceptance criteria as Given / When / Then. Include: (1) problem & business goal in 2 sentences, (2) numbered happy path for customer and pro (customer posts a project free with a budget → pros send offers → customer compares up to five offers → customer picks the pro; note if the idea depends on payment held until the job is done, which is NOT switched on yet), (3) top 5 edge cases (e.g., zero offers, all 5 offers are counters, Sparky mis-scopes from a blurry photo, customer delays confirming the project is done, commission tier/big-job discount calculation), (4) testable acceptance criteria checkboxes, (5) which pro fee rule applies (Starter 10%, Established 8%, Top Pro 6%, -1%/-2%/-3% at $1k/$5k/$10k+, 3% floor), and (6) explicitly OUT of scope for this sprint.
 
 <ceo_idea>
 [paste voice dump or notes]
-</ceo_idea>">Copy Prompt</button>
+</ceo_idea>
+
+Then write the exact message I should paste into Dylan's Claude Code.">Copy Prompt</button>
           </div>
         </div>
-      
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">6. Copy Honesty Check</span><span class="mini-pill">Claude / Grok</span></div>
+          <div class="use-when"><strong>Use when:</strong> Before any FetchBid page, ad, or pro pitch goes out, to make sure every claim is true today.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Check this FetchBid copy for honesty: [paste copy]. Flag any claim that isn&#x27;t true yet (for example, payment held until the job is done is NOT switched on yet), any promise we can&#x27;t keep, and any wording that breaks our glossary (customer, pro, project, offer, budget, price check, Sparky). Rewrite it so it&#x27;s accurate and still warm, and list each change with the reason.</pre>
+            <button type="button" class="copy-btn" data-copy="Check this FetchBid copy for honesty: [paste copy]. Flag any claim that isn&#x27;t true yet (for example, payment held until the job is done is NOT switched on yet), any promise we can&#x27;t keep, and any wording that breaks our glossary (customer, pro, project, offer, budget, price check, Sparky). Rewrite it so it&#x27;s accurate and still warm, and list each change with the reason.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">7. Where to Focus First (3–5 Services, 1–2 Counties)</span><span class="mini-pill">Grok DeepSearch / Marketplace Strategist</span></div>
+          <div class="use-when"><strong>Use when:</strong> You&#x27;re deciding where FetchBid&#x27;s testing effort goes next across the five test counties and 34 service types.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Help me choose where FetchBid should focus first: 3–5 services out of our 34 service types, and 1–2 counties out of Hillsborough, Pinellas, Pasco, Hernando, and Manatee. Use DeepSearch for demand signals (home age, housing growth, seasonal needs, Spanish-speaking households) and cite sources. Give a ranked table: Service | County | Why | Pros needed to cover it | Risk. End with the one combination to test first and what result would make us expand.</pre>
+            <button type="button" class="copy-btn" data-copy="Help me choose where FetchBid should focus first: 3–5 services out of our 34 service types, and 1–2 counties out of Hillsborough, Pinellas, Pasco, Hernando, and Manatee. Use DeepSearch for demand signals (home age, housing growth, seasonal needs, Spanish-speaking households) and cite sources. Give a ranked table: Service | County | Why | Pros needed to cover it | Risk. End with the one combination to test first and what result would make us expand.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">8. Weekly Zero-Offer Projects Review</span><span class="mini-pill">Grok Bot / Claude</span></div>
+          <div class="use-when"><strong>Use when:</strong> Every week, to find projects that got no offers and fix the cause before customers give up.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Review this week&#x27;s FetchBid projects that received zero offers: [paste export]. For each: service type, county, budget vs. typical price check, time since posted, and the most likely reason (no pros in that trade or county, budget too low, unclear scope, timing). Group by cause, then give the top 3 fixes ranked by projects saved, and a friendly follow-up draft for affected customers (for my approval, never auto-sent). Label anything you inferred.</pre>
+            <button type="button" class="copy-btn" data-copy="Review this week&#x27;s FetchBid projects that received zero offers: [paste export]. For each: service type, county, budget vs. typical price check, time since posted, and the most likely reason (no pros in that trade or county, budget too low, unclear scope, timing). Group by cause, then give the top 3 fixes ranked by projects saved, and a friendly follow-up draft for affected customers (for my approval, never auto-sent). Label anything you inferred.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">9. A Project Post Pros Can Price</span><span class="mini-pill">Claude / Sparky notes</span></div>
+          <div class="use-when"><strong>Use when:</strong> You want customers&#x27; project posts to give pros enough detail to make a confident offer.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Rewrite this customer project post so pros can price it without a back-and-forth: [paste post]. Keep the customer&#x27;s budget and voice. Make sure it has: service type, county/area, what needs doing, size or quantity, timing, access notes, and photos mentioned if relevant. Then list the questions a pro would still ask, and give a Spanish version. Use our glossary: customer, pro, project, offer, budget.</pre>
+            <button type="button" class="copy-btn" data-copy="Rewrite this customer project post so pros can price it without a back-and-forth: [paste post]. Keep the customer&#x27;s budget and voice. Make sure it has: service type, county/area, what needs doing, size or quantity, timing, access notes, and photos mentioned if relevant. Then list the questions a pro would still ask, and give a Spanish version. Use our glossary: customer, pro, project, offer, budget.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">10. Triangulate the Price Check with DeepSearch</span><span class="mini-pill">Grok DeepSearch</span></div>
+          <div class="use-when"><strong>Use when:</strong> You want to sanity-check FetchBid&#x27;s price check for a service against outside sources.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Use DeepSearch to triangulate a fair price range for [service type] in [county], FL. Find at least 3 independent sources (cost guides, local pro pricing pages, recent local discussions), cite each with a date, and note what&#x27;s included. Compare the range with our price check result: [price check]. Say whether ours looks low, fair, or high, and how confident you are. Don&#x27;t invent numbers.</pre>
+            <button type="button" class="copy-btn" data-copy="Use DeepSearch to triangulate a fair price range for [service type] in [county], FL. Find at least 3 independent sources (cost guides, local pro pricing pages, recent local discussions), cite each with a date, and note what&#x27;s included. Compare the range with our price check result: [price check]. Say whether ours looks low, fair, or high, and how confident you are. Don&#x27;t invent numbers.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">11. Let Our Own Project Data Check Prices</span><span class="mini-pill">ChatGPT / Claude</span></div>
+          <div class="use-when"><strong>Use when:</strong> You have real project and offer data and want it to test whether the price check is accurate.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Using our FetchBid project data [attach export: service type, county, budget, offers received, offer amounts, accepted offer, price check shown], compare the price check with actual offers and accepted offers by service type and county. Show a table: Service | County | Price check | Median offer | Accepted offer | Gap %. Flag services where the price check is off by more than [15]%, and suggest what to review. Use only the data provided; don&#x27;t fill gaps with guesses.</pre>
+            <button type="button" class="copy-btn" data-copy="Using our FetchBid project data [attach export: service type, county, budget, offers received, offer amounts, accepted offer, price check shown], compare the price check with actual offers and accepted offers by service type and county. Show a table: Service | County | Price check | Median offer | Accepted offer | Gap %. Flag services where the price check is off by more than [15]%, and suggest what to review. Use only the data provided; don&#x27;t fill gaps with guesses.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">12. Showing Price-Check Confidence</span><span class="mini-pill">App Builder&#x27;s Partner / Claude</span></div>
+          <div class="use-when"><strong>Use when:</strong> You want customers and pros to see how sure the price check is, without overpromising.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Propose how FetchBid should show price-check confidence to customers and pros. Give 3 options (for example, a range instead of one number, a High/Medium/Low label, or &#x27;based on N similar projects&#x27;), with pros and cons and sample wording in English and Spanish. Mark each option BUILDABLE NOW / NEEDS SERVER WORK. Keep it honest: never imply a guarantee.</pre>
+            <button type="button" class="copy-btn" data-copy="Propose how FetchBid should show price-check confidence to customers and pros. Give 3 options (for example, a range instead of one number, a High/Medium/Low label, or &#x27;based on N similar projects&#x27;), with pros and cons and sample wording in English and Spanish. Mark each option BUILDABLE NOW / NEEDS SERVER WORK. Keep it honest: never imply a guarantee.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">13. Offer Comparison Screen</span><span class="mini-pill">App Builder&#x27;s Partner / Claude</span></div>
+          <div class="use-when"><strong>Use when:</strong> You&#x27;re designing how customers compare up to five offers before picking a pro.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Design a FetchBid offer comparison screen where a customer compares up to five offers. List what each offer card should show (price, what&#x27;s included, timing, pro details, notes) and how to highlight differences without steering the customer. Write the spec as Given / When / Then, include edge cases (1 offer, 5 offers, tied prices, a counter-offer), and write the exact message for Dylan&#x27;s Claude Code.</pre>
+            <button type="button" class="copy-btn" data-copy="Design a FetchBid offer comparison screen where a customer compares up to five offers. List what each offer card should show (price, what&#x27;s included, timing, pro details, notes) and how to highlight differences without steering the customer. Write the spec as Given / When / Then, include edge cases (1 offer, 5 offers, tied prices, a counter-offer), and write the exact message for Dylan&#x27;s Claude Code.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">14. Test It Like a Real Customer</span><span class="mini-pill">Grok / Claude</span></div>
+          <div class="use-when"><strong>Use when:</strong> Before a release, to walk through FetchBid exactly as a first-time customer would.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Act as a first-time FetchBid customer in [county] who needs [service] and has a budget of [amount]. Walk through posting a project, reading the price check, and comparing offers, step by step, using the screens or notes I provide: [paste screenshots or notes]. Note every point of confusion, missing information, or trust worry, and rate each screen 1–5. Label this as a simulated test, not real customer feedback.</pre>
+            <button type="button" class="copy-btn" data-copy="Act as a first-time FetchBid customer in [county] who needs [service] and has a budget of [amount]. Walk through posting a project, reading the price check, and comparing offers, step by step, using the screens or notes I provide: [paste screenshots or notes]. Note every point of confusion, missing information, or trust worry, and rate each screen 1–5. Label this as a simulated test, not real customer feedback.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">15. Offer Rules Check</span><span class="mini-pill">App Builder&#x27;s Partner / Claude</span></div>
+          <div class="use-when"><strong>Use when:</strong> You want to confirm the offers flow follows FetchBid&#x27;s rules before Dylan changes anything.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Check these offer rules and screens against how FetchBid works: customers post free with a budget, pros send offers, and customers compare up to five offers. Rules/screens: [paste]. List each rule, whether the flow follows it, and any conflict. Flag anything that touches pay or pricing rules, which are frozen until I lift them, and anything that assumes payment held until the job is done is switched on (it isn&#x27;t yet).</pre>
+            <button type="button" class="copy-btn" data-copy="Check these offer rules and screens against how FetchBid works: customers post free with a budget, pros send offers, and customers compare up to five offers. Rules/screens: [paste]. List each rule, whether the flow follows it, and any conflict. Flag anything that touches pay or pricing rules, which are frozen until I lift them, and anything that assumes payment held until the job is done is switched on (it isn&#x27;t yet).">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">16. Payments, Milestones &amp; Change Orders</span><span class="mini-pill">Claude / ChatGPT</span></div>
+          <div class="use-when"><strong>Use when:</strong> You&#x27;re planning how held payments, milestones on bigger projects, and change orders should work once payments are switched on.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Plan how FetchBid could handle payment held until the job is done (not switched on yet), milestones for larger projects, and change orders when scope changes mid-project. For each: the customer experience, the pro experience, what triggers release, and disputes. Give edge cases and the questions to settle before launch. Mark anything that touches pay or pricing rules, which are frozen until I lift them. Flag legal questions for my attorney; this isn&#x27;t legal advice.</pre>
+            <button type="button" class="copy-btn" data-copy="Plan how FetchBid could handle payment held until the job is done (not switched on yet), milestones for larger projects, and change orders when scope changes mid-project. For each: the customer experience, the pro experience, what triggers release, and disputes. Give edge cases and the questions to settle before launch. Mark anything that touches pay or pricing rules, which are frozen until I lift them. Flag legal questions for my attorney; this isn&#x27;t legal advice.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">17. Questions for Your Lawyer (Never Legal Advice)</span><span class="mini-pill">Claude / ChatGPT</span></div>
+          <div class="use-when"><strong>Use when:</strong> Before a meeting with your attorney about FetchBid terms, payments, or pro agreements.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Help me prepare questions for my lawyer about FetchBid: [topic, e.g., customer and pro terms, payment held until the job is done, pro fee 10/8/6%]. Organize 10–15 clear questions by topic, note which documents to bring, and flag anything time-sensitive. Don&#x27;t answer the legal questions yourself; this is meeting prep, not legal advice.</pre>
+            <button type="button" class="copy-btn" data-copy="Help me prepare questions for my lawyer about FetchBid: [topic, e.g., customer and pro terms, payment held until the job is done, pro fee 10/8/6%]. Organize 10–15 clear questions by topic, note which documents to bring, and flag anything time-sensitive. Don&#x27;t answer the legal questions yourself; this is meeting prep, not legal advice.">Copy Prompt</button>
+          </div>
+        </div>
     </div>
   </section>
 
@@ -1377,15 +1779,178 @@ SECOND-OPINION STRESS-TESTING
       </div>
     
       <div class="wf-card">
-        <div class="wf-top-row"><span class="wf-title">Zero-Friction Itinerary & Award-Redemption Architect</span><span class="mini-pill">Claude / ChatGPT Deep Research</span></div>
+        <div class="wf-top-row"><span class="wf-title">Zero-Friction Trip Planner & Itinerary / Award-Redemption Architect</span><span class="mini-pill">Claude / ChatGPT Deep Research</span></div>
         <div class="use-when"><strong>Use when:</strong> You want a balanced, neighborhood-clustered itinerary plus a clear cash-vs-points trade-off table for a milestone trip.</div>
         <div class="prompt-box">
-          <pre class="prompt-text">Design a [N]-day itinerary for [Destination] in [Month] for an adult traveler who loves great food, local bakeries, movies/culture, and breathing room (no 7 AM forced marches). Rules: (1) Cluster each day by walkable neighborhood to minimize transit, (2) include a Reservation-Window Checklist (what must be booked 60/30/14 days out), and (3) compare Cash vs. Points/Miles redemption value in a clean table so I can see where points give ≥2¢/pt value vs. where paying cash wins.</pre>
-          <button type="button" class="copy-btn" data-copy="Design a [N]-day itinerary for [Destination] in [Month] for an adult traveler who loves great food, local bakeries, movies/culture, and breathing room (no 7 AM forced marches). Rules: (1) Cluster each day by walkable neighborhood to minimize transit, (2) include a Reservation-Window Checklist (what must be booked 60/30/14 days out), and (3) compare Cash vs. Points/Miles redemption value in a clean table so I can see where points give ≥2¢/pt value vs. where paying cash wins.">Copy Prompt</button>
+          <pre class="prompt-text">Design a [N]-day itinerary for [Destination] in [Month] for an adult traveler who loves great food, local bakeries, movies/culture, and breathing room (no 7 AM forced marches). Rules: (1) Cluster each day by walkable neighborhood to minimize transit, (2) include a Reservation-Window Checklist (what must be booked 60/30/14 days out), and (3) compare Cash vs. Points/Miles redemption value in a clean table so I can see where points give ≥2¢/pt value vs. where paying cash wins. Also include getting there and around (flights or drive, airport transfers), where to stay by neighborhood, a rough daily budget, and one rainy-day backup per day.</pre>
+          <button type="button" class="copy-btn" data-copy="Design a [N]-day itinerary for [Destination] in [Month] for an adult traveler who loves great food, local bakeries, movies/culture, and breathing room (no 7 AM forced marches). Rules: (1) Cluster each day by walkable neighborhood to minimize transit, (2) include a Reservation-Window Checklist (what must be booked 60/30/14 days out), and (3) compare Cash vs. Points/Miles redemption value in a clean table so I can see where points give ≥2¢/pt value vs. where paying cash wins. Also include getting there and around (flights or drive, airport transfers), where to stay by neighborhood, a rough daily budget, and one rainy-day backup per day.">Copy Prompt</button>
         </div>
       </div>
     
   </div>
+
+  </section>
+
+
+  <section class="sec" id="toolkit">
+    <div class="sec-head">
+      <div class="sec-kicker">For FetchBid and ISO Workforce Alliance</div>
+      <h2>Business Toolkit: Research, Voice &amp; Second Opinions</h2>
+    </div>
+    <p class="sec-intro">Quick, repeatable prompts for sizing up competitors, hearing customers, writing in your voice, and pressure-testing a plan before you commit.</p>
+    <div class="wf-grid">
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">1. Customer Pulse from X</span><span class="mini-pill">Grok</span></div>
+          <div class="use-when"><strong>Use when:</strong> You want to hear what Tampa Bay customers and pros are really saying about hiring home-services help.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Scan the last 30 days of X and public web posts from people in Tampa Bay (Hillsborough, Pinellas, Pasco, Hernando, Manatee) about hiring home-services pros. Pull the top 5 frustrations customers repeat and the top 3 complaints pros have about lead sites, with real examples. Say what each means for FetchBid in one sentence. Separate real posts from guesses.</pre>
+            <button type="button" class="copy-btn" data-copy="Scan the last 30 days of X and public web posts from people in Tampa Bay (Hillsborough, Pinellas, Pasco, Hernando, Manatee) about hiring home-services pros. Pull the top 5 frustrations customers repeat and the top 3 complaints pros have about lead sites, with real examples. Say what each means for FetchBid in one sentence. Separate real posts from guesses.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">2. Social Posts in Your Voice, Plus Spanish</span><span class="mini-pill">Claude / Grok</span></div>
+          <div class="use-when"><strong>Use when:</strong> You need posts for FetchBid or ISO Workforce Alliance that sound like you, in English and Spanish.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Write [3] social posts about [topic] for [FetchBid / ISO Workforce Alliance] in my voice: warm, confident, local, no hype. Match these samples of my writing: [paste 1–2 posts you&#x27;ve written]. Give each in English and natural Spanish, keep them under [80] words, and add one simple call to action. For FetchBid, use our glossary: customer, pro, project, offer, budget, price check, Sparky.</pre>
+            <button type="button" class="copy-btn" data-copy="Write [3] social posts about [topic] for [FetchBid / ISO Workforce Alliance] in my voice: warm, confident, local, no hype. Match these samples of my writing: [paste 1–2 posts you&#x27;ve written]. Give each in English and natural Spanish, keep them under [80] words, and add one simple call to action. For FetchBid, use our glossary: customer, pro, project, offer, budget, price check, Sparky.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">3. Score a Draft Against a Rubric</span><span class="mini-pill">Claude / ChatGPT</span></div>
+          <div class="use-when"><strong>Use when:</strong> You have a draft (pitch, email, page, spec) and want an objective score before it goes out.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Score this draft against a rubric: [paste draft]. Criteria (1–5 each): clarity, accuracy of facts, tone in my voice, call to action, and length. Show a table with the score and one fix per criterion, then give the revised draft. Don&#x27;t change facts I didn&#x27;t provide.</pre>
+            <button type="button" class="copy-btn" data-copy="Score this draft against a rubric: [paste draft]. Criteria (1–5 each): clarity, accuracy of facts, tone in my voice, call to action, and length. Show a table with the score and one fix per criterion, then give the revised draft. Don&#x27;t change facts I didn&#x27;t provide.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">4. Pre-Mortem Before a Launch</span><span class="mini-pill">Claude / Grok Think</span></div>
+          <div class="use-when"><strong>Use when:</strong> Before a FetchBid launch step, a new ISO program, or a big decision, to find what could sink it.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Run a pre-mortem on [plan]: imagine it&#x27;s [3 months] from now and it failed. List the 5 most likely reasons, ranked by likelihood, and for each give an early warning sign and one cheap step to prevent it now. End with the single biggest risk and what to watch this week.</pre>
+            <button type="button" class="copy-btn" data-copy="Run a pre-mortem on [plan]: imagine it&#x27;s [3 months] from now and it failed. List the 5 most likely reasons, ranked by likelihood, and for each give an early warning sign and one cheap step to prevent it now. End with the single biggest risk and what to watch this week.">Copy Prompt</button>
+          </div>
+        </div>
+    </div>
+
+  </section>
+
+  <section class="sec" id="personal">
+    <div class="sec-head">
+      <div class="sec-kicker">Your Week, Your Home, Your Decisions</div>
+      <h2>Personal &amp; Everyday AI</h2>
+    </div>
+    <p class="sec-intro">Friendly everyday prompts, plus the hidden gems from your original Grok playbook that quietly save time all year.</p>
+    <div class="wf-grid">
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">1. Plan the Week</span><span class="mini-pill">Grok / Everyday Helper</span></div>
+          <div class="use-when"><strong>Use when:</strong> Sunday evening or Monday morning, when FetchBid, ISO, and family all want a piece of your week.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Here&#x27;s everything on my plate this week: [paste list or calendar]. Build a realistic week plan: top 3 outcomes, a day-by-day schedule with focus blocks, what to delegate or drop, and buffer time. Protect [evenings / weekends] for family and the dogs.</pre>
+            <button type="button" class="copy-btn" data-copy="Here&#x27;s everything on my plate this week: [paste list or calendar]. Build a realistic week plan: top 3 outcomes, a day-by-day schedule with focus blocks, what to delegate or drop, and buffer time. Protect [evenings / weekends] for family and the dogs.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">2. Meals from the Fridge</span><span class="mini-pill">Grok / Everyday Helper</span></div>
+          <div class="use-when"><strong>Use when:</strong> You want dinner ideas from what&#x27;s already in the fridge, with no extra trip to the store.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Here&#x27;s what&#x27;s in my fridge and pantry: [list or photo]. Give me 3 dinner ideas I can make in under [30] minutes, with steps and any easy swaps. Note anything that&#x27;s about to go bad and should be used first.</pre>
+            <button type="button" class="copy-btn" data-copy="Here&#x27;s what&#x27;s in my fridge and pantry: [list or photo]. Give me 3 dinner ideas I can make in under [30] minutes, with steps and any easy swaps. Note anything that&#x27;s about to go bad and should be used first.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">3. Make a Decision</span><span class="mini-pill">Grok Think / Everyday Helper</span></div>
+          <div class="use-when"><strong>Use when:</strong> You&#x27;re weighing two or three options and want a clear, honest recommendation.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Help me decide: [decision]. My options: [A, B, C]. What matters most to me: [priorities]. Make a comparison table, name the trade-offs, give your recommendation and why, and tell me what new information would change it.</pre>
+            <button type="button" class="copy-btn" data-copy="Help me decide: [decision]. My options: [A, B, C]. What matters most to me: [priorities]. Make a comparison table, name the trade-offs, give your recommendation and why, and tell me what new information would change it.">Copy Prompt</button>
+          </div>
+        </div>
+    </div>
+    <h3 class="sub-head">Hidden Gems</h3>
+    <div class="gems-grid">
+      <div class="gem-card"><div class="gem-title">Snap It, Ask It</div><div class="prompt-box"><pre class="prompt-text">Photo of a label, letter, plant, part, or screen + &quot;What is this, and what should I do about it?&quot;</pre><button type="button" class="copy-btn" data-copy="Photo of a label, letter, plant, part, or screen + &quot;What is this, and what should I do about it?&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Voice Ramble, Then Clean Up</div><div class="prompt-box"><pre class="prompt-text">Ramble in Voice mode, then: &quot;Turn my ramble into a clean note with action items, keeping my meaning.&quot;</pre><button type="button" class="copy-btn" data-copy="Ramble in Voice mode, then: &quot;Turn my ramble into a clean note with action items, keeping my meaning.&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Lower a Bill Script</div><div class="prompt-box"><pre class="prompt-text">&quot;Write a short, polite phone script to lower my [internet/insurance/phone] bill. Include 2 fallback asks if they say no.&quot;</pre><button type="button" class="copy-btn" data-copy="&quot;Write a short, polite phone script to lower my [internet/insurance/phone] bill. Include 2 fallback asks if they say no.&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Read the Fine Print</div><div class="prompt-box"><pre class="prompt-text">&quot;Summarize this contract in plain English: costs, deadlines, cancellation, and anything unusual.&quot; [attach document]</pre><button type="button" class="copy-btn" data-copy="&quot;Summarize this contract in plain English: costs, deadlines, cancellation, and anything unusual.&quot; [attach document]">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Practice a Hard Conversation</div><div class="prompt-box"><pre class="prompt-text">&quot;Role-play [person] while I practice this conversation: [situation]. Stay realistic, then give me feedback.&quot;</pre><button type="button" class="copy-btn" data-copy="&quot;Role-play [person] while I practice this conversation: [situation]. Stay realistic, then give me feedback.&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Doctor Visit Prep</div><div class="prompt-box"><pre class="prompt-text">&quot;Help me prepare for my appointment about [topic]: questions to ask, symptoms to mention, and what to bring.&quot;</pre><button type="button" class="copy-btn" data-copy="&quot;Help me prepare for my appointment about [topic]: questions to ask, symptoms to mention, and what to bring.&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Say It Nicer or Firmer</div><div class="prompt-box"><pre class="prompt-text">&quot;Rewrite this message so it sounds [nicer / firmer] but still like me: [paste message].&quot;</pre><button type="button" class="copy-btn" data-copy="&quot;Rewrite this message so it sounds [nicer / firmer] but still like me: [paste message].&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">5-Whys Root Cause</div><div class="prompt-box"><pre class="prompt-text">&quot;Use the 5 Whys on this problem: [problem]. Keep asking why until we reach the root cause, then suggest a fix.&quot;</pre><button type="button" class="copy-btn" data-copy="&quot;Use the 5 Whys on this problem: [problem]. Keep asking why until we reach the root cause, then suggest a fix.&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Best Value Buy</div><div class="prompt-box"><pre class="prompt-text">&quot;Compare these options for [item]: [list]. Weigh price, quality, reviews, and longevity, and pick the best value.&quot;</pre><button type="button" class="copy-btn" data-copy="&quot;Compare these options for [item]: [list]. Weigh price, quality, reviews, and longevity, and pick the best value.&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Just Decide for Me</div><div class="prompt-box"><pre class="prompt-text">&quot;Just decide for me: [options]. Pick one, give one sentence why, and don&#x27;t ask follow-up questions.&quot;</pre><button type="button" class="copy-btn" data-copy="&quot;Just decide for me: [options]. Pick one, give one sentence why, and don&#x27;t ask follow-up questions.&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Learn Anything in 20 Minutes</div><div class="prompt-box"><pre class="prompt-text">&quot;Teach me [topic] in 20 minutes: the core ideas, a simple example, and 3 questions to check I got it.&quot;</pre><button type="button" class="copy-btn" data-copy="&quot;Teach me [topic] in 20 minutes: the core ideas, a simple example, and 3 questions to check I got it.&quot;">Copy Prompt</button></div></div>
+      <div class="gem-card"><div class="gem-title">Gift Finder</div><div class="prompt-box"><pre class="prompt-text">&quot;Find gift ideas for [person], who loves [interests], budget $[amount]. Give 5 ideas from thoughtful to fun.&quot;</pre><button type="button" class="copy-btn" data-copy="&quot;Find gift ideas for [person], who loves [interests], budget $[amount]. Give 5 ideas from thoughtful to fun.&quot;">Copy Prompt</button></div></div>
+    </div>
+
+  </section>
+
+  <section class="sec" id="fun">
+    <div class="sec-head">
+      <div class="sec-kicker">Creative Breaks</div>
+      <h2>Just for Fun</h2>
+    </div>
+    <p class="sec-intro">A few playful ways to use AI when you want a creative break.</p>
+    <div class="wf-grid">
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">Logo Mockups</span><span class="mini-pill">Grok Images</span></div>
+          <div class="use-when"><strong>Use when:</strong> You want quick visual ideas for a logo or refresh.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Create 3 logo mockups for [business], style [modern / classic / playful], colors [colors]. Keep them simple and readable at small sizes.</pre>
+            <button type="button" class="copy-btn" data-copy="Create 3 logo mockups for [business], style [modern / classic / playful], colors [colors]. Keep them simple and readable at small sizes.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">Photo to Art</span><span class="mini-pill">Grok Images</span></div>
+          <div class="use-when"><strong>Use when:</strong> You want to turn a favorite photo into art.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Turn this photo into [watercolor / oil painting / holiday card illustration] while keeping the faces and [dogs / people] recognizable. [attach photo]</pre>
+            <button type="button" class="copy-btn" data-copy="Turn this photo into [watercolor / oil painting / holiday card illustration] while keeping the faces and [dogs / people] recognizable. [attach photo]">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">Room Before / After</span><span class="mini-pill">Grok Images</span></div>
+          <div class="use-when"><strong>Use when:</strong> You&#x27;re picturing a room refresh.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Show this room redesigned in a [coastal / modern / cozy] style, keeping the layout and windows the same. [attach photo]</pre>
+            <button type="button" class="copy-btn" data-copy="Show this room redesigned in a [coastal / modern / cozy] style, keeping the layout and windows the same. [attach photo]">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">Plan the Party</span><span class="mini-pill">Grok / Everyday Helper</span></div>
+          <div class="use-when"><strong>Use when:</strong> You&#x27;re hosting and want the fun part handled.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Plan a [birthday / holiday] party for [N] guests with a [theme]. Include menu, decorations, a timeline for the day, and 2 fun activities.</pre>
+            <button type="button" class="copy-btn" data-copy="Plan a [birthday / holiday] party for [N] guests with a [theme]. Include menu, decorations, a timeline for the day, and 2 fun activities.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">Trivia Host</span><span class="mini-pill">Grok / Voice</span></div>
+          <div class="use-when"><strong>Use when:</strong> Game night with family.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Host a trivia game with 10 questions about [topic], mixed difficulty. Ask one at a time, wait for my answer, then reveal it and keep score.</pre>
+            <button type="button" class="copy-btn" data-copy="Host a trivia game with 10 questions about [topic], mixed difficulty. Ask one at a time, wait for my answer, then reveal it and keep score.">Copy Prompt</button>
+          </div>
+        </div>
+
+        <div class="wf-card">
+          <div class="wf-top-row"><span class="wf-title">Custom Story</span><span class="mini-pill">Grok / Claude</span></div>
+          <div class="use-when"><strong>Use when:</strong> A personalized story for family or a laugh.</div>
+          <div class="prompt-box">
+            <pre class="prompt-text">Write a short, funny story starring [names], featuring [dogs / inside joke], set in [place]. About 500 words, warm and playful.</pre>
+            <button type="button" class="copy-btn" data-copy="Write a short, funny story starring [names], featuring [dogs / inside joke], set in [place]. About 500 words, warm and playful.">Copy Prompt</button>
+          </div>
+        </div>
+    </div>
 
   </section>
 
@@ -1622,10 +2187,10 @@ SECOND-OPINION STRESS-TESTING
     <div class="wf-top-row"><span class="wf-title">1. The 10-Minute FetchBid Competitive Wedge Brief</span><span class="mini-pill">Grok → Claude</span></div>
     <div class="use-when"><strong>Use when:</strong> You want a razor-sharp positioning sheet before a big FetchBid demo or partner meeting.</div>
     <div class="prompt-box">
-      <pre class="prompt-text">Step 1 (Grok): Scan the last 30 days of web + X discussions on [Top 3 Competitors / VMS platforms]. Extract the 5 most painful, specific complaints staffing firms and hiring managers repeat—with real examples.
+      <pre class="prompt-text">Step 1 (Grok): Scan the last 30 days of web + X discussions on [Top 3 Competitors / lead sites]. Extract the 5 most painful, specific complaints customers and pros repeat—with real examples.
 
 Step 2 (Paste into Claude): Using these verified pain points, write a 1-page FetchBid Battlecard: (1) Our 15-second wedge opener, (2) 3 'Trap Questions' that make the buyer realize their current setup is costing them speed or margin, and (3) clean 2-sentence answers to their top 3 objections. Zero sales fluff.</pre>
-      <button type="button" class="copy-btn" data-copy="Step 1 (Grok): Scan the last 30 days of web + X discussions on [Top 3 Competitors / VMS platforms]. Extract the 5 most painful, specific complaints staffing firms and hiring managers repeat—with real examples.
+      <button type="button" class="copy-btn" data-copy="Step 1 (Grok): Scan the last 30 days of web + X discussions on [Top 3 Competitors / lead sites]. Extract the 5 most painful, specific complaints customers and pros repeat—with real examples.
 
 Step 2 (Paste into Claude): Using these verified pain points, write a 1-page FetchBid Battlecard: (1) Our 15-second wedge opener, (2) 3 'Trap Questions' that make the buyer realize their current setup is costing them speed or margin, and (3) clean 2-sentence answers to their top 3 objections. Zero sales fluff.">Copy Prompt</button>
     </div>
@@ -1667,8 +2232,8 @@ Step 2 (Paste into Claude): Using these verified pain points, write a 1-page Fet
     <div class="wf-top-row"><span class="wf-title">4. The Founder-to-Dylan 60-Second Feature Spec</span><span class="mini-pill">Claude / Claude Code</span></div>
     <div class="use-when"><strong>Use when:</strong> You have a FetchBid product insight after a user call and want to hand Dylan a spec he'll actually love.</div>
     <div class="prompt-box">
-      <pre class="prompt-text">I just got off a call with a staffing operator. Here is my raw voice-note dump: [paste dump]. Convert this into a crisp FetchBid Build Spec for Dylan: (1) Problem & business value in 2 sentences, (2) Exact user flow (numbered steps), (3) 4 real-world staffing edge cases to handle, (4) Acceptance criteria checklist, and (5) What we are intentionally NOT building yet.</pre>
-      <button type="button" class="copy-btn" data-copy="I just got off a call with a staffing operator. Here is my raw voice-note dump: [paste dump]. Convert this into a crisp FetchBid Build Spec for Dylan: (1) Problem & business value in 2 sentences, (2) Exact user flow (numbered steps), (3) 4 real-world staffing edge cases to handle, (4) Acceptance criteria checklist, and (5) What we are intentionally NOT building yet.">Copy Prompt</button>
+      <pre class="prompt-text">I just got off a call with a FetchBid customer or pro. Here is my raw voice-note dump: [paste dump]. Convert this into a crisp FetchBid Build Spec for Dylan: (1) Problem & business value in 2 sentences, (2) Exact user flow (numbered steps), (3) 4 real-world customer or pro edge cases to handle, (4) Acceptance criteria checklist, and (5) What we are intentionally NOT building yet.</pre>
+      <button type="button" class="copy-btn" data-copy="I just got off a call with a FetchBid customer or pro. Here is my raw voice-note dump: [paste dump]. Convert this into a crisp FetchBid Build Spec for Dylan: (1) Problem & business value in 2 sentences, (2) Exact user flow (numbered steps), (3) 4 real-world customer or pro edge cases to handle, (4) Acceptance criteria checklist, and (5) What we are intentionally NOT building yet.">Copy Prompt</button>
     </div>
   </div>
 
@@ -1870,7 +2435,7 @@ Step 2 (Paste into Claude): Using these verified pain points, write a 1-page Fet
         <div class="legit-col green">
           <div class="legit-label">✅ Green Flags</div>
           <ul>
-            <li>Payments stay in Stripe escrow, start to finish.</li>
+            <li>Keep payments on the platform, start to finish (once payment held until the job is done is switched on).</li>
             <li>Verify Florida licenses on the DBPR license lookup.</li>
             <li>Check the certificate of insurance (COI) with the insurer or agent.</li>
             <li>Identity checks before a pro is listed.</li>
@@ -1879,8 +2444,8 @@ Step 2 (Paste into Claude): Using these verified pain points, write a 1-page Fet
       </div>
       <div class="legit-check-label">Quick Check · AI Prompt</div>
       <div class="prompt-box">
-        <pre class="prompt-text">Review this FetchBid message, pro profile, or dispute: [paste it]. Flag off-platform payment requests, overpayment or refund tricks, license or insurance gaps, review manipulation, and account-takeover signs. Suggest a fair next step that keeps payment in Stripe escrow.</pre>
-        <button type="button" class="copy-btn" data-copy="Review this FetchBid message, pro profile, or dispute: [paste it]. Flag off-platform payment requests, overpayment or refund tricks, license or insurance gaps, review manipulation, and account-takeover signs. Suggest a fair next step that keeps payment in Stripe escrow.">Copy</button>
+        <pre class="prompt-text">Review this FetchBid message, pro profile, or dispute: [paste it]. Flag off-platform payment requests, overpayment or refund tricks, license or insurance gaps, review manipulation, and account-takeover signs. Suggest a fair next step that keeps payment on the platform.</pre>
+        <button type="button" class="copy-btn" data-copy="Review this FetchBid message, pro profile, or dispute: [paste it]. Flag off-platform payment requests, overpayment or refund tricks, license or insurance gaps, review manipulation, and account-takeover signs. Suggest a fair next step that keeps payment on the platform.">Copy</button>
       </div>
     </div>
     <div class="legit-card">
@@ -2053,6 +2618,7 @@ Step 2 (Paste into Claude): Using these verified pain points, write a 1-page Fet
 
 <footer>
   Merry Christmas, Julie — Here's to 50, ISO Workforce Alliance, FetchBid, and a winning 2027. — Brandon
+  <div class="closing-line">One last thing, Julie: check any money, legal, or medical answer before acting on it.</div>
 </footer>
 
 <script>
