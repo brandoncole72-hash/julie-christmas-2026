@@ -1542,7 +1542,8 @@
     if (scratchAwarded) return;
     scratchAwarded = true;
     sCtx.clearRect(0, 0, sc.width, sc.height);
-    scratchMsg.textContent = 'GRAND PRIZE: Your round-trip flight to Vegas for Nationals is on me. Merry Christmas and happy 50th! — Brandon';
+    setBankroll(bankroll + 250);
+    scratchMsg.textContent = 'GRAND PRIZE: Your round-trip flight to Vegas for Nationals is on me! Plus +$250 in play money, so go have fun at the tables. — Brandon';
     launchConfetti(105);
   }
 
