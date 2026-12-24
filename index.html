@@ -978,7 +978,7 @@
               <div class="prize-cell"><div class="prize-icon">🐎</div><div class="prize-name">Trifecta</div><div class="prize-sub">Track Winner</div></div>
               <div class="prize-cell"><div class="prize-icon">🎳</div><div class="prize-name">Strike</div><div class="prize-sub">Vegas Nationals</div></div>
               <div class="prize-cell"><div class="prize-icon">🐾</div><div class="prize-name">Cash</div><div class="prize-sub">Good Boy</div></div>
-              <div class="prize-cell"><div class="prize-icon">🧁</div><div class="prize-name">Golden Whisk</div><div class="prize-sub">Sweet Year</div></div>
+              <div class="prize-cell"><div class="prize-icon">✈️</div><div class="prize-name">Vegas Flight</div><div class="prize-sub">On Brandon</div></div>
               <div class="prize-cell"><div class="prize-icon">🏆</div><div class="prize-name">FetchBid</div><div class="prize-sub">Soaring High</div></div>
             </div>
             <canvas id="scratchCanvas"></canvas>
@@ -1504,7 +1504,7 @@
     sCtx.fillText('★  SCRATCH HERE FOR YOUR 50TH BONUS  ★', sc.width / 2, sc.height / 2 - 6);
     sCtx.font = '600 11px Inter, sans-serif';
     sCtx.fillStyle = '#174536';
-    sCtx.fillText('Rub foil with finger or mouse · Win +$250 VIP Credits', sc.width / 2, sc.height / 2 + 15);
+    sCtx.fillText('Rub foil with finger or mouse · Grand prize inside', sc.width / 2, sc.height / 2 + 15);
 
     scratchAwarded = false;
     scratchMsg.textContent = 'Rub the champagne-gold foil with your finger or mouse to reveal your prizes!';
@@ -1542,8 +1542,7 @@
     if (scratchAwarded) return;
     scratchAwarded = true;
     sCtx.clearRect(0, 0, sc.width, sc.height);
-    setBankroll(bankroll + 250);
-    scratchMsg.textContent = 'JACKPOT (+$250 VIP Bonus)! Wishing you a lucky, unstoppable 50th—may you cash at the track today, FetchBid soar, Dylan throw strikes in Vegas, and Brutus, Stella & Cash stay spoiled!';
+    scratchMsg.textContent = 'GRAND PRIZE: Your round-trip flight to Vegas for Nationals is on me. Merry Christmas and happy 50th! — Brandon';
     launchConfetti(105);
   }
 
