@@ -314,10 +314,15 @@
     color: #FAF7F2;
     box-shadow: 0 28px 70px rgba(0,0,0,0.68), inset 0 0 0 1px rgba(235, 210, 155, 0.14);
     overflow: hidden;
-    max-height: 94dvh;
+    max-height: 92vh;
+    max-height: 92dvh;
     display: flex;
     flex-direction: column;
+    min-height: 0;
   }
+  .lounge-header,
+  .bankroll-bar,
+  .tabs { flex: 0 0 auto; }
 
   .lounge-header {
     padding: 16px 18px 12px;
@@ -431,8 +436,12 @@
   }
 
   .lounge-body {
-    padding: 16px 16px 18px;
+    padding: 16px 16px 22px;
+    flex: 1 1 auto;
+    min-height: 0;
     overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
   }
   .tab-panel { display: none; }
   .tab-panel.active { display: block; }
@@ -773,14 +782,14 @@
     touch-action: none;
   }
   .scratch-msg {
-    min-height: 44px;
-    margin-top: 10px;
-    padding: 8px 10px;
+    min-height: 40px;
+    margin-top: 8px;
+    padding: 7px 10px;
     border-radius: 10px;
     background: rgba(23, 69, 54, 0.45);
     border: 1px solid rgba(216, 180, 108, 0.35);
     font-size: 12.5px;
-    line-height: 1.45;
+    line-height: 1.38;
     color: var(--gold-pale);
     text-align: center;
     display: flex;
@@ -792,6 +801,24 @@
     display: flex;
     gap: 8px;
     margin-top: 10px;
+    padding-bottom: 2px;
+  }
+  /* Short viewports: compact the scratch ticket so the action buttons always
+     stay inside the modal with breathing room above the bottom gold border. */
+  @media (max-height: 800px) {
+    .lounge-header { padding: 12px 18px 9px; }
+    .bankroll-bar { padding: 7px 18px; }
+    .tabs { padding: 8px 14px; }
+    .lounge-body { padding-top: 12px; padding-bottom: 18px; }
+    .ticket-shell { padding: 10px; margin-bottom: 8px; }
+    .ticket-head { margin-bottom: 7px; }
+    .scratch-stage { height: 168px; }
+    .scratch-msg { margin-top: 7px; min-height: 36px; padding: 6px 9px; font-size: 12px; }
+    .scratch-actions { margin-top: 8px; }
+  }
+  @media (max-height: 700px) {
+    .scratch-stage { height: 140px; }
+    .lounge-title { font-size: 21px; }
   }
   .scratch-actions button {
     flex: 1;
@@ -800,7 +827,7 @@
   @media (max-width: 440px) {
     .card { padding: 30px 20px 24px; }
     .note p { font-size: 14.5px; }
-    .lounge-body { padding: 14px 12px 16px; }
+    .lounge-body { padding: 14px 12px 20px; }
   }
 </style>
 </head>
@@ -1276,9 +1303,8 @@
 
   function buildDeck() {
     deck = [];
-    for (let d = 0; d < 2; d++) {
-      for (const s of SUITS) for (const r of RANKS) deck.push({ r, s });
-    }
+    // Single 52-card deck, dealt without replacement, so no card can repeat.
+    for (const s of SUITS) for (const r of RANKS) deck.push({ r, s });
     for (let i = deck.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [deck[i], deck[j]] = [deck[j], deck[i]];
@@ -1287,7 +1313,12 @@
   buildDeck();
 
   function drawCard() {
-    if (deck.length < 15) buildDeck();
+    // Never reshuffle mid-hand: a fresh deck would contain cards already on the table.
+    if (deck.length === 0) {
+      buildDeck();
+      const inPlay = playerHand.concat(dealerHand);
+      deck = deck.filter(c => !inPlay.some(x => x.r === c.r && x.s === c.s));
+    }
     return deck.pop();
   }
 
@@ -1343,6 +1374,8 @@
     }
     activeBet = bjBet;
     setBankroll(bankroll - activeBet);
+    // Reshuffle the single deck between hands when fewer than 15 cards remain.
+    if (deck.length < 15) buildDeck();
     inRound = true;
     hideDealerHole = true;
     playerHand = [drawCard(), drawCard()];
